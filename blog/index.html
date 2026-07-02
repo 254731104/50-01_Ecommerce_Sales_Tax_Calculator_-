@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sales Tax Blog – Tips, Guides &amp; News for Ecommerce Sellers | TaxCalc</title>
+<meta name="description" content="Learn about US sales tax rules, ecommerce nexus, category exemptions, and state-by-state guides. Practical tips for online sellers.">
+<link rel="canonical" href="https://taxcalc.pages.dev/blog/index.html">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4777085562103932" crossorigin="anonymous"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>body{font-family:'Inter',sans-serif;transition:background .2s,color .2s}
+html.dark{background:#111827;color:#f9fafb}
+html.dark .card{background:#1f2937;color:#f9fafb}
+html.dark .card h3{color:#f9fafb}
+html.dark .card p{color:#d1d5db}</style>
+<script>(function(){const s=localStorage.getItem('theme');if(s==='dark'||(!s&&matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.classList.add('dark');})();</script>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 transition-colors">
+<nav class="bg-white dark:bg-gray-800 shadow-sm border-b border-gray-200 dark:border-gray-700">
+<div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+<a href="../index.html" class="text-lg font-bold text-indigo-600 dark:text-indigo-400 flex items-center gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/></svg>TaxCalc</a>
+<div class="hidden md:flex items-center gap-5 text-sm font-medium text-gray-600 dark:text-gray-300">
+<a href="../calculator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">Calculator</a>
+<a href="../compare.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">Compare</a>
+<a href="../categories/index.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">Categories</a>
+<a href="index.html" class="text-indigo-600 dark:text-indigo-400">Blog</a>
+<a href="../about.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">About</a>
+<button id="darkBtn" class="p-1.5 rounded hover:bg-gray-100 dark:hover:bg-gray-700" onclick="toggleDark()">&#127769;</button>
+</div>
+<button class="md:hidden p-2 rounded" onclick="document.getElementById('mb').classList.toggle('hidden')">
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+</button>
+</div>
+</nav>
+<div id="mb" class="hidden md:hidden bg-white dark:bg-gray-800 px-4 pb-4 space-y-2 text-sm">
+<a href="../calculator.html" class="block py-2">Calculator</a>
+<a href="../compare.html" class="block py-2">Compare</a>
+<a href="../blog/index.html" class="block py-2 text-indigo-600 font-medium">Blog</a>
+</div>
+
+<main class="max-w-4xl mx-auto px-4 py-10">
+<h1 class="text-3xl font-bold text-gray-900 dark:text-white mb-2">Sales Tax Blog</h1>
+<p class="text-gray-500 dark:text-gray-400 mb-8">Tips, guides, and news for ecommerce sellers navigating US sales tax.</p>
+
+<!-- TODO: populate with 30 articles -->
+<div class="grid gap-6" id="postList"></div>
+</main>
+
+<footer class="mt-16 border-t border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800">
+<div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-gray-400 dark:text-gray-500">&copy; 2026 TaxCalc. All rights reserved.</div>
+</footer>
+
+<script>
+const posts=[
+{title:"The Ultimate Guide to US Sales Tax for Ecommerce Sellers in 2026",slug:"ultimate-guide-us-sales-tax-ecommerce-2026",cat:"Guide",tags:["nexus","ecommerce","overview"]},
+{title:"What is Economic Nexus? Everything Remote Sellers Need to Know",slug:"what-is-economic-nexus-everything-remote-sellers",cat:"Guide",tags:["nexus","remote selling"]},
+{title:"How to Register for Sales Tax in Your State – Step by Step",slug:"how-register-sales-tax-state-step-by-step",cat:"Tutorial",tags:["registration","compliance"]},
+{title:"Sales Tax Exemptions: Which Products Aren't Taxed?",slug:"sales-tax-exemptions-which-products-not-taxed",cat:"Guide",tags:["exemptions","categories"]},
+{title:"Amazon vs Shopify vs Etsy: Sales Tax Comparison for Marketplace Sellers",slug:"amazon-shopify-etsy-sales-tax-comparison",cat:"Comparison",tags:["marketplaces","platforms"]},
+{title:"How to Handle Sales Tax for Multi-State Online Business",slug:"handle-sales-tax-multi-state-online-business",cat:"Guide",tags:["multi-state","strategy"]},
+{title:"Sales Tax Holiday Dates 2026: When Shopping Gets Tax-Free",slug:"sales-tax-holiday-dates-2026",cat:"News",tags:["holidays","timing"]},
+{title:"Digital Products and Sales Tax: The Complete 2026 Update",slug:"digital-products-sales-tax-complete-2026",cat:"Guide",tags:["digital","products"]},
+{title:"Sales Tax Audits: How to Protect Your Business",slug:"sales-tax-audits-how-protect-business",cat:"Guide",tags:["audits","compliance"]},
+{title:"Dropshipping and Sales Tax: What Suppliers Need to Know",slug:"dropshipping-sales-tax-suppliers-know",cat:"Guide",tags:["dropshipping","suppliers"]},
+{title:"How to Calculate Sales Tax Using Our Free Calculator",slug:"calculate-sales-tax-free-calculator",cat:"Tutorial",tags:["calculator","tutorial"]},
+{title:"State-by-State Sales Tax Rates: January 2026 Update",slug:"state-by-state-sales-tax-rates-january-2026",cat:"Reference",tags:["rates","reference"]},
+{title:"Common Sales Tax Mistakes New Ecommerce Sellers Make",slug:"common-sales-tax-mistakes-new-sellers",cat:"Guide",tags:["mistakes","beginners"]},
+{title:"Sales Tax vs Use Tax: What's the Difference?",slug:"sales-tax-vs-use-tax-whats-difference",cat:"Education",tags:["use tax","legal"]},
+{title:"How to File Sales Tax Returns on Time (Every Time)",slug:"file-sales-tax-returns-on-time",cat:"Tutorial",tags:["filing","returns"]},
+{title:"International Sellers: Do You Need to Collect US Sales Tax?",slug:"international-sellers-us-sales-tax-needed",cat:"Guide",tags:["international","foreign sellers"]},
+{title:"Sales Tax Nexus Explained: Physical vs Economic",slug:"sales-tax-nexus-explained-physical-economic",cat:"Education",tags:["nexus","explained"]},
+{title:"Best Sales Tax Software for Small Ecommerce Businesses",slug:"best-sales-tax-software-small-ecommerce",cat:"Review",tags:["software","tools"]},
+{title:"How to Apply for a Resale Certificate in Any State",slug:"apply-resale-certificate-any-state",cat:"Tutorial",tags:["resale","wholesale"]},
+{title:"Sales Tax on Clothing: State Rules You Need to Know",slug:"sales-tax-clothing-state-rules-know",cat:"Guide",tags:["clothing","exemptions"]},
+{title:"Food Sales Tax: Why Groceries Are Different Everywhere",slug:"food-sales-tax-groceries-different-everywhere",cat:"Guide",tags:["food","groceries"]},
+{title:"How to Handle Sales Tax for Subscription Box Businesses",slug:"handle-sales-tax-subscription-box",cat:"Guide",tags:["subscription","recurring"]},
+{title:"Sales Tax Exempt Organizations: Who Qualifies?",slug:"sales-tax-exempt-organizations-who-qualifies",cat:"Education",tags:["nonprofit","exempt"]},
+{title:"What Happens If You Forget to Collect Sales Tax?",slug:"forget-collect-sales-tax-what-happens",cat:"Guide",tags:["mistakes","consequences"]},
+{title:"How to Set Up Sales Tax in Your Online Store – Beginner's Checklist",slug:"setup-sales-tax-online-store-beginners-checklist",cat:"Tutorial",tags:["setup","checklist"]},
+{title:"Sales Tax Thresholds That Changed in 2026: What's New",slug:"sales-tax-thresholds-changed-2026",cat:"News",tags:["updates","changes"]},
+{title:"Understanding Combined vs Separate State Tax Systems",slug:"understanding-combined-separate-state-tax-systems",cat:"Education",tags:["systems","comparison"]},
+{title:"How to Handle Sales Tax Returns and Refunds Correctly",slug:"handle-sales-tax-returns-refunds-correctly",cat:"Tutorial",tags:["returns","refunds"]},
+{title:"Sales Tax and SEO: Why Blogging About Tax Helps Your Store",slug:"sales-tax-seo-blogging-helps-store",cat:"Marketing",tags:["SEO","content"]},
+{title:"The Future of Sales Tax: What Ecommerce Sellers Should Watch",slug:"future-sales-tax-ecommerce-sellers-watch",cat:"Analysis",tags:["future","predictions"]}
+];
+
+const list=document.getElementById('postList');
+posts.forEach(function(p){
+  const d=document.createElement('div');
+  d.className='card bg-white dark:bg-gray-800 rounded-2xl shadow border border-gray-100 dark:border-gray-700 p-6 hover:border-indigo-300 transition-colors';
+  d.innerHTML='<div class="flex items-center gap-2 mb-2"><span class="text-xs font-medium px-2 py-0.5 rounded bg-indigo-50 dark:bg-indigo-900/40 text-indigo-600 dark:text-indigo-400">'+p.cat+'</span><span class="text-xs text-gray-400">•</span><span class="text-xs text-gray-400">'+p.tags.join(', ')+'</span></div><h3 class="text-lg font-bold text-gray-900 dark:text-white mb-1"><a href="'+p.slug+'.html">'+p.title+'</a></h3><p class="text-sm text-gray-500 dark:text-gray-400">Click to read the full guide on '+p.title.toLowerCase()+'.</p>';
+  list.appendChild(d);
+});
+</script>
+<script>function toggleDark(){const h=document.documentElement;if(h.classList.contains('dark')){h.classList.remove('dark');localStorage.setItem('theme','light');}else{h.classList.add('dark');localStorage.setItem('theme','dark');}}document.addEventListener('DOMContentLoaded',function(){const b=document.getElementById('darkBtn');if(b)b.innerHTML=document.documentElement.classList.contains('dark')?'&#9728;':'&#127769;';});</script>
+</body>
+</html>

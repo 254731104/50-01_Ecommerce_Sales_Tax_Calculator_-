@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sales Tax by Category – Clothing, Food, Digital &amp; More | TaxCalc</title>
+<meta name="description" content="Understand sales tax rules by category. Learn which products are exempt in each state, grocery discounts, clothing tax holidays, and how digital products are taxed in 2026.">
+<link rel="canonical" href="https://taxcalc.pages.dev/categories/index.html">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-puf-4777085562103932" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+<style>
+  body{font-family:'Inter',sans-serif;transition:background .2s,color .2s}
+  html.dark{background:#111827;color:#f9fafb}
+  html.dark .card{background:#1f2937;color:#f9fafb}
+  html.dark a{text-decoration:none;color:inherit}
+</style>
+<script>(function(){const s=localStorage.getItem('theme');if(s==='dark'||(!s&&window.matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.classList.add('dark');})();</script>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 transition-colors">
+
+<nav class="bg-white dark:bg-gray-800 shadow-sm border-b border-gray-200 dark:border-gray-700">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="../index.html" class="text-lg font-bold text-indigo-600 dark:text-indigo-400 flex items-center gap-2">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/></svg>
+      TaxCalc
+    </a>
+    <div class="hidden md:flex items-center gap-5 text-sm font-medium text-gray-600 dark:text-gray-300">
+      <a href="../calculator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">Calculator</a>
+      <a href="../compare.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">Compare States</a>
+      <a href="index.html" class="text-indigo-600 dark:text-indigo-400">Categories</a>
+      <a href="../blog/index.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">Blog</a>
+      <button id="darkBtn" class="p-1.5 rounded hover:bg-gray-100 dark:hover:bg-gray-700 text-lg" onclick="toggleDark()">🌙</button>
+    </div>
+    <button id="mobBtn" class="md:hidden p-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700" onclick="toggleMob()">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<div id="mobMenu" class="hidden md:hidden bg-white dark:bg-gray-800 px-4 pb-4 space-y-2 text-sm">
+  <a href="../calculator.html" class="block py-2">Calculator</a>
+  <a href="../compare.html" class="block py-2">Compare States</a>
+  <a href="index.html" class="block py-2 text-indigo-600 font-medium">Categories</a>
+  <a href="../blog/index.html" class="block py-2">Blog</a>
+  <button onclick="toggleDark()" class="py-2">🌙 Toggle Dark Mode</button>
+</div>
+
+<main class="max-w-4xl mx-auto px-4 py-10">
+  <h1 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Sales Tax by Product Category</h1>
+  <p class="text-gray-500 dark:text-gray-400 mb-8">Different product categories are taxed differently across US states. Here's a quick overview.</p>
+
+  <div class="card bg-white dark:bg-gray-800 rounded-2xl shadow border border-gray-100 dark:border-gray-700 p-6 md:p-8 mb-8">
+    <h2 class="text-xl font-bold text-gray-900 dark:text-white mb-3">🛒 Grocery &amp; Food</h2>
+    <p class="text-gray-600 dark:text-gray-400 leading-relaxed mb-4">Most states offer a reduced rate or full exemption on grocery food. Some states discount by a percentage (e.g. CO saves 25%), while others exempt completely. Prepared meals, snacks, and restaurant food often face different rules.</p>
+    <a href="../calculator.html" class="text-indigo-600 dark:text-indigo-400 font-medium hover:underline">Try it: Select Food category in calculator →</a>
+  </div>
+
+  <div class="card bg-white dark:bg-gray-800 rounded-2xl shadow border border-gray-100 dark:border-gray-700 p-6 md:p-8 mb-8">
+    <h2 class="text-xl font-bold text-gray-900 dark:text-white mb-3">👕 Clothing</h2>
+    <p class="text-gray-600 dark:text-gray-400 leading-relaxed mb-4">Clothing tax exemptions vary widely. Some states fully exempt clothing under a threshold (e.g. NH under $175 per item), others offer flat discounts, and a few tax everything. Many states hold annual "clothing tax holidays" with zero tax for a few days.</p>
+    <a href="../calculator.html" class="text-indigo-600 dark:text-indigo-400 font-medium hover:underline">Try it: Select Clothing category in calculator →</a>
+  </div>
+
+  <div class="card bg-white dark:bg-gray-800 rounded-2xl shadow border border-gray-100 dark:border-gray-700 p-6 md:p-8 mb-8">
+    <h2 class="text-xl font-bold text-gray-900 dark:text-white mb-3">💻 Digital Products</h2>
+    <p class="text-gray-600 dark:text-gray-400 leading-relaxed mb-4">Digital products (e-books, software, streaming) are a rapidly changing area. Some states tax them identically to physical goods, while others have no digital product tax yet. If you sell digital goods, always check the latest rules for each state.</p>
+    <a href="../calculator.html" class="text-indigo-600 dark:text-indigo-400 font-medium hover:underline">Try it: Select General (no discount) in calculator →</a>
+  </div>
+
+  <div class="card bg-white dark:bg-gray-800 rounded-2xl shadow border border-gray-100 dark:border-gray-700 p-6 md:p-8 mb-8">
+    <h2 class="text-xl font-bold text-gray-900 dark:text-white mb-3">📦 General Merchandise</h2>
+    <p class="text-gray-600 dark:text-gray-400 leading-relaxed mb-4">Standard taxable items like electronics, furniture, and household goods typically face the full combined sales tax rate. This is the default category in our calculator—if you're unsure, select General Merchandise for the safest estimate.</p>
+    <a href="../calculator.html" class="text-indigo-600 dark:text-indigo-400 font-medium hover:underline">Try it: Select General Merchandise in calculator →</a>
+  </div>
+</main>
+
+<footer class="mt-16 border-t border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-gray-400 dark:text-gray-500">&copy; 2026 TaxCalc. All rights reserved.</div>
+</footer>
+
+<script>
+function toggleDark(){const h=document.documentElement;if(h.classList.contains('dark')){h.classList.remove('dark');localStorage.setItem('theme','light');}else{h.classList.add('dark');localStorage.setItem('theme','dark');}}
+document.addEventListener('DOMContentLoaded',function(){const b=document.getElementById('darkBtn');if(b)b.innerHTML=document.documentElement.classList.contains('dark')?'☀️':'🌙';});
+function toggleMob(){const m=document.getElementById('mobMenu');m.classList.toggle('hidden');}
+</script>
+</body>
+</html>

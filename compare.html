@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare Sales Tax Rates by State – Side by Side | TaxCalc</title>
+<meta name="description" content="Compare sales tax rates across all 50 US states. See combined rate (state + local avg), category exemptions for food, clothing &amp; digital products, and tax-free holiday dates.">
+<link rel="canonical" href="https://taxcalc.pages.dev/compare.html">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4777085562103932" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+<style>
+  body{font-family:'Inter',sans-serif;transition:background .2s,color .2s}
+  html.dark{background:#111827;color:#f9fafb}
+  html.dark .card{background:#1f2937;color:#f9fafb}
+  html.dark table{color:#f9fafb}
+  html.dark thead{background:#374151}
+  html.dark tbody tr{border-color:#374151}
+  html.dark tbody td{color:#f9fafb}
+  html.dark a{text-decoration:none;color:inherit}
+  html.dark .st-btn{background:#374151;color:#f9fafb;border-color:#4b5563}
+  html.dark .st-btn:hover{background:#4b5563}
+</style>
+<script>(function(){const s=localStorage.getItem('theme');if(s==='dark'||(!s&&window.matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.classList.add('dark');})();</script>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 transition-colors">
+
+<nav class="bg-white dark:bg-gray-800 shadow-sm border-b border-gray-200 dark:border-gray-700">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="index.html" class="text-lg font-bold text-indigo-600 dark:text-indigo-400 flex items-center gap-2">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/></svg>
+      TaxCalc
+    </a>
+    <div class="hidden md:flex items-center gap-5 text-sm font-medium text-gray-600 dark:text-gray-300">
+      <a href="calculator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">Calculator</a>
+      <a href="compare.html" class="text-indigo-600 dark:text-indigo-400">Compare</a>
+      <a href="categories/index.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">Categories</a>
+      <a href="blog/index.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">Blog</a>
+      <a href="about.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">About</a>
+      <button id="darkBtn" class="p-1.5 rounded hover:bg-gray-100 dark:hover:bg-gray-700 text-lg" onclick="toggleDark()">🌙</button>
+    </div>
+    <button class="md:hidden p-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700" onclick="document.getElementById('cm').classList.toggle('hidden')">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<div id="cm" class="hidden md:hidden bg-white dark:bg-gray-800 px-4 pb-4 space-y-2 text-sm">
+  <a href="calculator.html" class="block py-2">Calculator</a>
+  <a href="compare.html" class="block py-2 text-indigo-600 font-medium">Compare</a>
+  <a href="categories/index.html" class="block py-2">Categories</a>
+  <a href="blog/index.html" class="block py-2">Blog</a>
+  <a href="about.html" class="block py-2">About</a>
+</div>
+
+<main class="max-w-5xl mx-auto px-4 py-10">
+  <h1 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Compare Sales Tax Rates by State</h1>
+  <p class="text-gray-500 dark:text-gray-400 mb-8">Side-by-side comparison of sales tax rates across all 50 states plus Washington D.C.</p>
+
+  <div class="overflow-x-auto card bg-white dark:bg-gray-800 rounded-2xl shadow-lg border border-gray-100 dark:border-gray-700">
+    <table class="w-full text-sm">
+      <thead>
+        <tr class="border-b border-gray-200 dark:border-gray-700">
+          <th class="text-left px-4 py-3 font-semibold text-gray-700 dark:text-gray-300">State</th>
+          <th class="text-right px-4 py-3 font-semibold text-gray-700 dark:text-gray-300">General</th>
+          <th class="text-right px-4 py-3 font-semibold text-gray-700 dark:text-gray-300">Food</th>
+          <th class="text-right px-4 py-3 font-semibold text-gray-700 dark:text-gray-300">Clothing</th>
+          <th class="text-right px-4 py-3 font-semibold text-gray-700 dark:text-gray-300">Digital</th>
+          <th class="text-center px-4 py-3 font-semibold text-gray-700 dark:text-gray-300">View</th>
+        </tr>
+      </thead>
+      <tbody id="compBody"></tbody>
+    </table>
+  </div>
+</main>
+
+<script>
+const SR=[
+{s:"AL",n:"Alabama",b:.04,fb:-.02,cb:-.02,d:0},
+{s:"AK",n:"Alaska",b:0,fb:0,cb:0,d:0},
+{s:"AZ",n:"Arizona",b:.056,fb:-.03,cb:-.03,d:0},
+{s:"AR",n:"Arkansas",b:.065,fb:-.015,cb:-.015,d:0},
+{s:"CA",n:"California",b:.0725,fb:0,cb:0,d:0},
+{s:"CO",n:"Colorado",b:.076,fb:-.035,cb:-.035,d:0},
+{s:"CT",n:"Connecticut",b:.0635,fb:0,cb:-.01,d:0},
+{s:"DE",n:"Delaware",b:0,fb:0,cb:0,d:0},
+{s:"DC",n:"Washington D.C.",b:.06,fb:0,cb:0,d:0},
+{s:"FL",n:"Florida",b:.06,fb:-.02,cb:-.02,d:0},
+{s:"GA",n:"Georgia",b:.064,fb:-.02,cb:0,d:0},
+{s:"HI",n:"Hawaii",b:.0416,fb:0,cb:0,d:0},
+{s:"ID",n:"Idaho",b:.06,fb:0,cb:0,d:0},
+{s:"IL",n:"Illinois",b:.0875,fb:-.025,cb:-.025,d:0},
+{s:"IN",n:"Indiana",b:.07,fb:0,cb:0,d:0},
+{s:"IA",n:"Iowa",b:.07,fb:-.025,cb:0,d:0},
+{s:"KS",n:"Kansas",b:.063,fb:-.025,cb:0,d:0},
+{s:"KY",n:"Kentucky",b:.07,fb:-.01,cb:0,d:0},
+{s:"LA",n:"Louisiana",b:.0635,fb:-.02,cb:0,d:0},
+{s:"ME",n:"Maine",b:.065,fb:-.025,cb:-.025,d:0},
+{s:"MD",n:"Maryland",b:.06,fb:-.015,cb:0,d:0},
+{s:"MA",n:"Massachusetts",b:.075,fb:-.025,cb:-.025,d:0},
+{s:"MI",n:"Michigan",b:.075,fb:0,cb:0,d:0},
+{s:"MN",n:"Minnesota",b:.0775,fb:-.025,cb:0,d:0},
+{s:"MS",n:"Mississippi",b:.07,fb:-.025,cb:-.025,d:0},
+{s:"MO",n:"Missouri",b:.072,fb:-.015,cb:0,d:0},
+{s:"MT",n:"Montana",b:0,fb:0,cb:0,d:0},
+{s:"NE",n:"Nebraska",b:.066,fb:-.025,cb:0,d:0},
+{s:"NV",n:"Nevada",b:.08,fb:0,cb:0,d:0},
+{s:"NH",n:"New Hampshire",b:.06,fb:0,cb:-.025,d:0},
+{s:"NJ",n:"New Jersey",b:.0695,fb:0,cb:-.025,d:0},
+{s:"NM",n:"New Mexico",b:.072,fb:-.01,cb:0,d:0},
+{s:"NY",n:"New York",b:.0775,fb:-.025,cb:-.025,d:0},
+{s:"NC",n:"North Carolina",b:.0675,fb:-.015,cb:-.015,d:0},
+{s:"ND",n:"North Dakota",b:.0675,fb:-.025,cb:0,d:0},
+{s:"OH",n:"Ohio",b:.075,fb:-.015,cb:-.015,d:0},
+{s:"OK",n:"Oklahoma",b:.0715,fb:-.025,cb:-.025,d:0},
+{s:"OR",n:"Oregon",b:0,fb:0,cb:0,d:0},
+{s:"PA",n:"Pennsylvania",b:.085,fb:-.01,cb:-.01,d:0},
+{s:"RI",n:"Rhode Island",b:.0775,fb:-.025,cb:0,d:0},
+{s:"SC",n:"South Carolina",b:.075,fb:0,cb:0,d:0},
+{s:"SD",n:"South Dakota",b:0,fb:0,cb:0,d:0},
+{s:"TN",n:"Tennessee",b:.085,fb:0,cb:-.025,d:0},
+{s:"TX",n:"Texas",b:.075,fb:-.025,cb:-.025,d:0},
+{s:"UT",n:"Utah",b:.0675,fb:-.015,cb:-.015,d:0},
+{s:"VT",n:"Vermont",b:.083,fb:0,cb:0,d:0},
+{s:"VA",n:"Virginia",b:.075,fb:-.025,cb:-.025,d:0},
+{s:"WA",n:"Washington",b:.082,fb:0,cb:0,d:0},
+{s:"WV",n:"West Virginia",b:.0675,fb:-.025,cb:-.025,d:0},
+{s:"WI",n:"Wisconsin",b:.08375,fb:-.025,cb:-.025,d:0},
+{s:"WY",n:"Wyoming",b:.064,fb:-.01,cb:0,d:0}
+];
+
+const body=document.getElementById('compBody');
+SR.forEach(function(r){
+  var tr=document.createElement('tr');
+  tr.className='border-b border-gray-100 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-750';
+  function fmt(v){return(v*100).toFixed(2)+'%';}
+  function z(v){return v===0?'—':fmt(v);}
+  tr.innerHTML='<td class="px-4 py-3">'+r.n+'</td>'+
+    '<td class="px-4 py-3 text-right font-medium">'+z(r.b)+'</td>'+
+    '<td class="px-4 py-3 text-right text-gray-600 dark:text-gray-400">'+z(r.b+(r.fb||0))+'</td>'+
+    '<td class="px-4 py-3 text-right text-gray-600 dark:text-gray-400">'+z(r.b+(r.cb||0))+'</td>'+
+    '<td class="px-4 py-3 text-right text-gray-600 dark:text-gray-400">'+z(r.b)+'</td>'+
+    '<td class="px-4 py-3 text-center"><a href="states/'+r.s.toLowerCase()+'.html" class="inline-block px-3 py-1 text-xs rounded border border-gray-300 dark:border-gray-600 hover:bg-indigo-600 hover:text-white transition-colors st-btn">Details</a></td>';
+  body.appendChild(tr);
+});
+</script>
+
+<footer class="mt-16 border-t border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-gray-400 dark:text-gray-500">&copy; 2026 TaxCalc. All rights reserved.</div>
+</footer>
+
+<script>
+function toggleDark(){const h=document.documentElement;if(h.classList.contains('dark')){h.classList.remove('dark');localStorage.setItem('theme','light');}else{h.classList.add('dark');localStorage.setItem('theme','dark');}}
+document.addEventListener('DOMContentLoaded',function(){const b=document.getElementById('darkBtn');if(b)b.innerHTML=document.documentElement.classList.contains('dark')?'☀️':'🌙';});
+</script>
+</body>
+</html>

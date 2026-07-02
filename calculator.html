@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sales Tax Calculator – Free Ecommerce Tool | TaxCalc</title>
+<meta name="description" content="Free online sales tax calculator for ecommerce sellers. Instantly compute sales tax rate, total price with tax, reverse tax amount &amp; breakdown by product category. Optimized for Shopify, Etsy &amp; Amazon sellers.">
+<link rel="canonical" href="https://taxcalc.pages.dev/calculator.html">
+<meta name="theme-color" content="#4f46e5">
+<meta name="author" content="TaxCalc Team">
+<meta name="geo.region" content="US">
+<meta name="geo.placename" content="United States">
+<meta property="og:title" content="Sales Tax Calculator – Free Ecommerce Tool">
+<meta property="og:description" content="Free online sales tax calculator for ecommerce sellers. Instantly compute sales tax rate, total price with tax, reverse tax amount &amp; breakdown.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://taxcalc.pages.dev/calculator.html">
+<meta property="og:image" content="https://taxcalc.pages.dev/covers/calculator-hero.svg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sales Tax Calculator – Free Ecommerce Tool">
+<meta name="twitter:description" content="Calculate sales tax instantly. Reverse tax, compare states, breakdown by category—all free in your browser.">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4777085562103932" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+<style>
+  body{font-family:'Inter',sans-serif;transition:background .2s,color .2s}
+  :root{--p:#4f46e5}
+  html.dark{--tw-bg-opacity:1;background:#111827;color:#f9fafb}
+  html.dark .card{background:#1f2937;border-color:#374151;color:#f9fafb}
+  html.dark .input-field{background:#374151;color:#f9fafb;border-color:#4b5563}
+  html.dark .input-field:focus{border-color:var(--p);box-shadow:0 0 0 3px rgba(79,70,229,.3)}
+  html.dark .result-box{background:#374151;color:#f9fafb}
+  html.dark select{background:#374151;color:#f9fafb}
+</style>
+<script>
+  (function(){const s=localStorage.getItem('theme');if(s==='dark'||(!s&&window.matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.classList.add('dark');})();
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Sales Tax Calculator",
+  "description":"Calculate sales tax for all 50 US states. Free online tool for ecommerce sellers.",
+  "url":"https://taxcalc.pages.dev/calculator.html",
+  "applicationCategory":"FinanceApplication",
+  "operatingSystem":"Web Browser",
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+  "browserRequirements":"Requires JavaScript"
+}
+</script>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 transition-colors">
+
+<nav class="bg-white dark:bg-gray-800 shadow-sm border-b border-gray-200 dark:border-gray-700">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="index.html" class="text-lg font-bold text-indigo-600 dark:text-indigo-400 flex items-center gap-2">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calculator"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 14h-2"/><path d="M16 18h-2"/><path d="M8 10h8"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/></svg>
+      TaxCalc
+    </a>
+    <div class="hidden md:flex items-center gap-5 text-sm font-medium text-gray-600 dark:text-gray-300">
+      <a href="calculator.html" class="text-indigo-600 dark:text-indigo-400">Calculator</a>
+      <a href="compare.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">Compare States</a>
+      <a href="categories/b2b.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">Categories</a>
+      <a href="blog/index.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">Blog</a>
+      <a href="about.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">About</a>
+      <button id="darkBtn" class="p-1.5 rounded hover:bg-gray-100 dark:hover:bg-gray-700 text-lg" onclick="toggleDark()">🌙</button>
+    </div>
+    <!-- Mobile menu btn -->
+    <button id="mobBtn" class="md:hidden p-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700" onclick="toggleMob()">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<main class="max-w-4xl mx-auto px-4 py-10">
+  <div class="text-center mb-8">
+    <h1 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-3">Sales Tax Calculator</h1>
+    <p class="text-gray-500 dark:text-gray-400">Instantly calculate sales tax for any US state and product category</p>
+  </div>
+
+  <div class="card bg-white dark:bg-gray-800 rounded-2xl shadow-lg border border-gray-100 dark:border-gray-700 p-6 md:p-8 mb-8">
+    <form id="taxForm" onsubmit="return calc(event)">
+      <div class="grid md:grid-cols-2 gap-5">
+        <div>
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">State</label>
+          <select id="state" class="input-field w-full border border-gray-300 dark:border-gray-600 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:bg-gray-700 dark:text-white" required>
+            <option value="">Select a state…</option>
+            <option value="AL">Alabama (AL)</option>
+            <option value="AK">Alaska (AK)</option>
+            <option value="AZ">Arizona (AZ)</option>
+            <option value="CA">California (CA)</option>
+            <option value="CO">Colorado (CO)</option>
+            <option value="CT">Connecticut (CT)</option>
+            <option value="DE">Delaware (DE)</option>
+            <option value="DC">Washington, D.C. (DC)</option>
+            <option value="FL">Florida (FL)</option>
+            <option value="GA">Georgia (GA)</option>
+            <option value="HI">Hawaii (HI)</option>
+            <option value="ID">Idaho (ID)</option>
+            <option value="IL">Illinois (IL)</option>
+            <option value="IN">Indiana (IN)</option>
+            <option value="IA">Iowa (IA)</option>
+            <option value="KS">Kansas (KS)</option>
+            <option value="KY">Kentucky (KY)</option>
+            <option value="LA">Louisiana (LA)</option>
+            <option value="ME">Maine (ME)</option>
+            <option value="MD">Maryland (MD)</option>
+            <option value="MA">Massachusetts (MA)</option>
+            <option value="MI">Michigan (MI)</option>
+            <option value="MN">Minnesota (MN)</option>
+            <option value="MS">Mississippi (MS)</option>
+            <option value="MO">Missouri (MO)</option>
+            <option value="MT">Montana (MT)</option>
+            <option value="NE">Nebraska (NE)</option>
+            <option value="NV">Nevada (NV)</option>
+            <option value="NH">New Hampshire (NH)</option>
+            <option value="NJ">New Jersey (NJ)</option>
+            <option value="NM">New Mexico (NM)</option>
+            <option value="NY">New York (NY)</option>
+            <option value="NC">North Carolina (NC)</option>
+            <option value="ND">North Dakota (ND)</option>
+            <option value="OH">Ohio (OH)</option>
+            <option value="OK">Oklahoma (OK)</option>
+            <option value="OR">Oregon (OR)</option>
+            <option value="PA">Pennsylvania (PA)</option>
+            <option value="RI">Rhode Island (RI)</option>
+            <option value="SC">South Carolina (SC)</option>
+            <option value="SD">South Dakota (SD)</option>
+            <option value="TN">Tennessee (TN)</option>
+            <option value="TX">Texas (TX)</option>
+            <option value="UT">Utah (UT)</option>
+            <option value="VT">Vermont (VT)</option>
+            <option value="VA">Virginia (VA)</option>
+            <option value="WA">Washington (WA)</option>
+            <option value="WV">West Virginia (WV)</option>
+            <option value="WI">Wisconsin (WI)</option>
+            <option value="WY">Wyoming (WY)</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">Category</label>
+          <select id="cat" class="input-field w-full border border-gray-300 dark:border-gray-600 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:bg-gray-700 dark:text-white">
+            <option value="general">General Merchandise</option>
+            <option value="food">Grocery Food</option>
+            <option value="clothing">Clothing</option>
+            <option value="digital">Digital Products</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">Mode</label>
+          <select id="mode" class="input-field w-full border border-gray-300 dark:border-gray-600 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:bg-gray-700 dark:text-white">
+            <option value="add">Add Tax to Price</option>
+            <option value="extract">Extract Tax from Total</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">Price ($)</label>
+          <input type="number" id="price" min="0" step="0.01" class="input-field w-full border border-gray-300 dark:border-gray-600 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:bg-gray-700 dark:text-white" placeholder="0.00" required>
+        </div>
+      </div>
+      <button type="submit" class="mt-6 w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 rounded-lg transition-colors text-base">Calculate Sales Tax</button>
+    </form>
+  </div>
+
+  <!-- Results -->
+  <div id="results" class="hidden">
+    <div class="card bg-white dark:bg-gray-800 rounded-2xl shadow-lg border border-gray-100 dark:border-gray-700 p-6 md:p-8">
+      <h2 class="text-xl font-bold text-gray-900 dark:text-white mb-6">Results</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4" id="resGrid"></div>
+    </div>
+  </div>
+
+  <div class="mt-10">
+    <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">How It Works</h2>
+    <div class="space-y-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+      <p>Enter the state, select your product category, input the price, and choose whether to add tax on top or extract it from a total. Our calculator handles the rest—using the combined state + average local rate for each state.</p>
+      <p>Every US state has different rules for which items are taxed and at what rate. Grocery food and clothing are commonly exempt or discounted in many states, while digital products are increasingly being taxed. We cover the four main categories so you get accurate estimates for most ecommerce scenarios.</p>
+    </div>
+  </div>
+</main>
+
+<footer class="mt-16 border-t border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-gray-400 dark:text-gray-500">
+    <p>&copy; 2026 TaxCalc. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+// State base rates + category adjustments (simplified)
+const SR=[
+{s:"AL",base:.04,bf:-.02,cf:-.02,df:0},
+{s:"AK",base:0,bf:0,cf:0,df:0},
+{s:"AZ",base:.056,bf:-.03,cf:-.03,df:0},
+{s:"AR",base:.065,bf:-.015,cf:-.015,df:0},
+{s:"CA",base:.0725,bf:0,cf:0,df:0},
+{s:"CO",base:.076,bf:-.035,cf:-.035,df:0},
+{s:"CT",base:.0635,bf:0,cf:-.01,df:0},
+{s:"DE",base:0,bf:0,cf:0,df:0},
+{s:"DC",base:.06,bf:0,cf:0,df:0},
+{s:"FL",base:.06,bf:-.02,cf:-.02,df:0},
+{s:"GA",base:.064,bf:-.02,cf:0,df:0},
+{s:"HI",base:.0416,bf:0,cf:0,df:0},
+{s:"ID",base:.06,bf:0,cf:0,df:0},
+{s:"IL",base:.0875,bf:-.025,cf:-.025,df:0},
+{s:"IN",base:.07,bf:0,cf:0,df:0},
+{s:"IA",base:.07,bf:-.025,cf:0,df:0},
+{s:"KS",base:.063,bf:-.025,cf:0,df:0},
+{s:"KY",base:.07,bf:-.01,cf:0,df:0},
+{s:"LA",base:.0635,bf:-.02,cf:0,df:0},
+{s:"ME",base:.065,bf:-.025,cf:-.025,df:0},
+{s:"MD",base:.06,bf:-.015,cf:0,df:0},
+{s:"MA",base:.075,bf:-.025,cf:-.025,df:0},
+{s:"MI",base:.075,bf:0,cf:0,df:0},
+{s:"MN",base:.0775,bf:-.025,cf:0,df:0},
+{s:"MS",base:.07,bf:-.025,cf:-.025,df:0},
+{s:"MO",base:.072,bf:-.015,cf:0,df:0},
+{s:"MT",base:0,bf:0,cf:0,df:0},
+{s:"NE",base:.066,bf:-.025,cf:0,df:0},
+{s:"NV",base:.08,bf:0,cf:0,df:0},
+{s:"NH",base:.06,bf:0,cf:-.025,df:0},
+{s:"NJ",base:.0695,bf:0,cf:-.025,df:0},
+{s:"NM",base:.072,bf:-.01,cf:0,df:0},
+{s:"NY",base:.0775,bf:-.025,cf:-.025,df:0},
+{s:"NC",base:.0675,bf:-.015,cf:-.015,df:0},
+{s:"ND",base:.0675,bf:-.025,cf:0,df:0},
+{s:"OH",base:.075,bf:-.015,cf:-.015,df:0},
+{s:"OK",base:.0715,bf:-.025,cf:-.025,df:0},
+{s:"OR",base:0,bf:0,cf:0,df:0},
+{s:"PA",base:.085,bf:-.01,cf:-.01,df:0},
+{s:"RI",base:.0775,bf:-.025,cf:0,df:0},
+{s:"SC",base:.075,bf:0,cf:0,df:0},
+{s:"SD",base:0,bf:0,cf:0,df:0},
+{s:"TN",base:.085,bf:0,cf:-.025,df:0},
+{s:"TX",base:.075,bf:-.025,cf:-.025,df:0},
+{s:"UT",base:.0675,bf:-.015,cf:-.015,df:0},
+{s:"VT",base:.083,bf:0,cf:0,df:0},
+{s:"VA",base:.075,bf:-.025,cf:-.025,df:0},
+{s:"WA",base:.082,bf:0,cf:0,df:0},
+{s:"WV",base:.0675,bf:-.025,cf:-.025,df:0},
+{s:"WI",base:.08375,bf:-.025,cf:-.025,df:0},
+{s:"WY",base:.064,bf:-.01,cf:0,df:0}
+];
+
+function rateFor(s,cat){const e=SR.find(x=>x.s===s);if(!e)return 0;const c=cat==='food'?'bf':cat==='clothing'?'cf':'df';return Math.max(0,e.base+(e[c]||0))}
+
+function calc(e){
+  e.preventDefault();
+  const st=document.getElementById('state').value,p=parseFloat(document.getElementById('price').value),m=document.getElementById('mode').value,c=document.getElementById('cat').value;
+  if(!st||isNaN(p))return false;
+  const r=rateFor(st,c);
+  let tax,subtotal,total;
+  if(m==='add'){subtotal=p;tax=subtotal*r;total=subtotal+tax;}
+  else{total=p;tax=total-(total/(1+r));subtotal=total-tax;}
+  tax=Math.round(tax*100)/100;subtotal=Math.round(subtotal*100)/100;total=Math.round(total*100)/100;
+  document.getElementById('resGrid').innerHTML=`
+    <div class="result-box bg-gray-50 dark:bg-gray-700 rounded-xl p-4 text-center"><div class="text-xs text-gray-500 dark:text-gray-400 uppercase mb-1">Rate</div><div class="text-2xl font-bold text-indigo-600 dark:text-indigo-400">${(r*100).toFixed(2)}%</div></div>
+    <div class="result-box bg-gray-50 dark:bg-gray-700 rounded-xl p-4 text-center"><div class="text-xs text-gray-500 dark:text-gray-400 uppercase mb-1">Subtotal</div><div class="text-2xl font-bold text-gray-900 dark:text-white">$${subtotal.toFixed(2)}</div></div>
+    <div class="result-box bg-gray-50 dark:bg-gray-700 rounded-xl p-4 text-center"><div class="text-xs text-gray-500 dark:text-gray-400 uppercase mb-1">Tax</div><div class="text-2xl font-bold text-red-600 dark:text-red-400">$${tax.toFixed(2)}</div></div>
+    <div class="result-box bg-indigo-50 dark:bg-indigo-900/40 rounded-xl p-4 text-center"><div class="text-xs text-gray-500 dark:text-gray-400 uppercase mb-1">Total</div><div class="text-2xl font-bold text-indigo-600 dark:text-indigo-400">$${total.toFixed(2)}</div></div>
+  `;
+  document.getElementById('results').classList.remove('hidden');
+  return false;
+}
+
+function toggleDark(){const h=document.documentElement;if(h.classList.contains('dark')){h.classList.remove('dark');localStorage.setItem('theme','light');}else{h.classList.add('dark');localStorage.setItem('theme','dark');}}
+document.addEventListener('DOMContentLoaded',function(){const b=document.getElementById('darkBtn');if(b)b.innerHTML=document.documentElement.classList.contains('dark')?'☀️':'🌙';});
+</script>
+</body>
+</html>

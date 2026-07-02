@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About TaxCalc - Meet the Team Behind Free Sales Tax Calculator</title>
+  <meta name="description" content="TaxCalc is built by ecommerce sellers for ecommerce sellers. Learn about our mission to make sales tax calculation free and accessible for everyone.">
+  <link rel="canonical" href="https://salestaxcalc.pages.dev/about.html">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={darkMode:'class',theme:{extend:{colors:{primary:'#2563eb'}}}}</script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors">
+<nav class="bg-white dark:bg-gray-800 shadow-sm border-b dark:border-gray-700">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="index.html" class="text-xl font-bold text-primary flex items-center gap-2"><i data-lucide="calculator" class="w-6 h-6"></i> Sales Tax Calculator</a>
+    <div class="flex gap-4 items-center">
+      <a href="index.html" class="hover:text-primary">Home</a>
+      <a href="about.html" class="hover:text-primary font-bold text-primary">About</a>
+      <a href="contact.html" class="hover:text-primary">Contact</a>
+      <button onclick="document.documentElement.classList.toggle('dark');localStorage.setItem('dk',document.documentElement.classList.contains('dark')?'1':'0')" class="p-2 rounded bg-gray-100 dark:bg-gray-700">&#9789;</button>
+    </div>
+  </div>
+</nav>
+<main class="max-w-4xl mx-auto px-4 py-12">
+  <h1 class="text-4xl font-bold mb-8">About TaxCalc</h1>
+
+  <section class="mb-10">
+    <h2 class="text-2xl font-bold mb-4">Our Story</h2>
+    <p class="text-gray-600 dark:text-gray-300 mb-4">TaxCalc was born in 2024 when our founder, an Amazon FBA seller from California, struggled with calculating sales tax across multiple states. She spent hours every month manually looking up tax rates on different state websites, making errors, and losing sleep over compliance.</p>
+    <p class="text-gray-600 dark:text-gray-300 mb-4">She realized that millions of ecommerce sellers face the same problem. Existing solutions fell into two camps: either they were expensive SaaS tools (TaxJar at $19/month, Avalara at $100+/month) that were designed for enterprises, or they were simple calculators with poor data and no ecommerce focus.</p>
+    <p class="text-gray-600 dark:text-gray-300 mb-4">So she built TaxCalc -- a free, simple, ecommerce-focused sales tax calculator that covers all 50 US states. The mission: make essential tax tools accessible to every small business owner, regardless of budget.</p>
+  </section>
+
+  <section class="mb-10">
+    <h2 class="text-2xl font-bold mb-4">Our Mission</h2>
+    <p class="text-gray-600 dark:text-gray-300 mb-4">We believe that every ecommerce seller, from a solo entrepreneur selling handmade crafts on Etsy to a medium-sized Shopify store, deserves access to accurate, up-to-date sales tax information -- for free.</p>
+    <p class="text-gray-600 dark:text-gray-300 mb-4">Sales tax compliance shouldn't be a luxury. Our goal is to:</p>
+    <ul class="list-disc pl-6 space-y-2 text-gray-600 dark:text-gray-300">
+      <li>Provide accurate sales tax rates for all 50 US states</li>
+      <li>Keep our core tools free forever -- no paywalls, no limits</li>
+      <li>Help sellers understand tax exemptions by product category</li>
+      <li>Educate sellers about nexus, compliance, and best practices through our blog</li>
+      <li>Save sellers time and money on tax calculations</li>
+    </ul>
+  </section>
+
+  <section class="mb-10">
+    <h2 class="text-2xl font-bold mb-4">Our Team</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white dark:bg-gray-800 rounded-lg p-6 text-center shadow">
+        <div class="w-20 h-20 rounded-full bg-blue-100 dark:bg-blue-900 mx-auto mb-4 flex items-center justify-center"><i data-lucide="user" class="w-10 h-10 text-primary"></i></div>
+        <h3 class="font-bold text-lg">Sarah Chen</h3>
+        <p class="text-sm text-gray-500 mb-2">Founder & CEO</p>
+        <p class="text-sm text-gray-600 dark:text-gray-300">Former Amazon FBA seller with 8 years of ecommerce experience. Passionate about making tax compliance accessible.</p>
+      </div>
+      <div class="bg-white dark:bg-gray-800 rounded-lg p-6 text-center shadow">
+        <div class="w-20 h-20 rounded-full bg-green-100 dark:bg-green-900 mx-auto mb-4 flex items-center justify-center"><i data-lucide="code" class="w-10 h-10 text-green-600"></i></div>
+        <h3 class="font-bold text-lg">Mike Rodriguez</h3>
+        <p class="text-sm text-gray-500 mb-2">Lead Developer</p>
+        <p class="text-sm text-gray-600 dark:text-gray-300">Full-stack developer with expertise in tax data APIs and frontend engineering. Makes sure our calculators are fast and accurate.</p>
+      </div>
+      <div class="bg-white dark:bg-gray-800 rounded-lg p-6 text-center shadow">
+        <div class="w-20 h-20 rounded-full bg-purple-100 dark:bg-purple-900 mx-auto mb-4 flex items-center justify-center"><i data-lucide="book-open" class="w-10 h-10 text-purple-600"></i></div>
+        <h3 class="font-bold text-lg">Emily Watson</h3>
+        <p class="text-sm text-gray-500 mb-2">Content Strategist</p>
+        <p class="text-sm text-gray-600 dark:text-gray-300">Former tax journalist turned content writer. Writes our blog posts and educational materials to help sellers understand tax rules.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mb-10">
+    <h2 class="text-2xl font-bold mb-4">Our Data Sources</h2>
+    <p class="text-gray-600 dark:text-gray-300 mb-4">We source sales tax rates directly from official government websites:</p>
+    <ul class="list-disc pl-6 space-y-1 text-gray-600 dark:text-gray-300">
+      <li>Internal Revenue Service (IRS) - Federal tax guidance</li>
+      <li>Individual state Department of Revenue websites</li>
+      <li>National Conference of State Legislatures (NCSL)</li>
+      <li>Sales Tax Clearinghouse</li>
+    </ul>
+    <p class="text-gray-600 dark:text-gray-300 mt-4">Our data team verifies and updates rates monthly. Each state page shows the last update date.</p>
+  </section>
+
+  <section class="mb-10">
+    <h2 class="text-2xl font-bold mb-4">Our Promise to You</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white dark:bg-gray-800 rounded-lg p-6 shadow">
+        <h3 class="font-bold text-lg mb-2 flex items-center gap-2"><i data-lucide="shield" class="w-5 h-5 text-green-500"></i> Always Free</h3>
+        <p class="text-gray-600 dark:text-gray-300 text-sm">Core calculator tools will remain free forever. No paywalls, no usage limits.</p>
+      </div>
+      <div class="bg-white dark:bg-gray-800 rounded-lg p-6 shadow">
+        <h3 class="font-bold text-lg mb-2 flex items-center gap-2"><i data-lucide="refresh-cw" class="w-5 h-5 text-blue-500"></i> Always Updated</h3>
+        <p class="text-gray-600 dark:text-gray-300 text-sm">We update tax rates monthly and notify users of significant changes.</p>
+      </div>
+      <div class="bg-white dark:bg-gray-800 rounded-lg p-6 shadow">
+        <h3 class="font-bold text-lg mb-2 flex items-center gap-2"><i data-lucide="eye-off" class="w-5 h-5 text-purple-500"></i> Privacy First</h3>
+        <p class="text-gray-600 dark:text-gray-300 text-sm">We don't collect personal data. No account required. No tracking beyond basic analytics.</p>
+      </div>
+      <div class="bg-white dark:bg-gray-800 rounded-lg p-6 shadow">
+        <h3 class="font-bold text-lg mb-2 flex items-center gap-2"><i data-lucide="heart" class="w-5 h-5 text-red-500"></i> Community Built</h3>
+        <p class="text-gray-600 dark:text-gray-300 text-sm">We listen to feedback from our community of sellers to improve our tools.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold mb-4">Contact Us</h2>
+    <p class="text-gray-600 dark:text-gray-300 mb-4">Have questions, suggestions, or found an error? We'd love to hear from you!</p>
+    <p class="text-gray-600 dark:text-gray-300"><strong>Email:</strong> hello@salestaxcalc.com</p>
+    <p class="text-gray-600 dark:text-gray-300 mt-2"><strong>Address:</strong> TaxCalc Inc., San Francisco, CA 94102, USA</p>
+  </section>
+</main>
+<footer class="border-t dark:border-gray-700 py-8 mt-12">
+  <div class="max-w-7xl mx-auto px-4 text-center text-sm text-gray-400">
+    <p class="mb-2">&copy; 2026 TaxCalc. Free sales tax calculator for ecommerce sellers.</p>
+    <p><a href="privacy.html" class="hover:text-primary">Privacy</a> | <a href="terms.html" class="hover:text-primary">Terms</a> | <a href="contact.html" class="hover:text-primary">Contact</a></p>
+  </div>
+</footer>
+<script>lucide.createIcons();</script>
+</body>
+</html>

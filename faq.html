@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frequently Asked Questions – Sales Tax Calculator | TaxCalc</title>
+<meta name="description" content="Answers to the most common questions about US sales tax for ecommerce sellers. Learn about nexus rules, category exemptions, remote selling obligations, and more.">
+<link rel="canonical" href="https://taxcalc.pages.dev/faq.html">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4777085562103932" crossorigin="anonymous"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>body{font-family:'Inter',sans-serif;transition:background .2s,color .2s}
+html.dark{background:#111827;color:#f9fafb}
+html.dark .card{background:#1f2937;color:#f9fafb}
+html.dark thead{background:#374151}
+html.dark tbody td{color:#f9fafb}</style>
+<script>(function(){const s=localStorage.getItem('theme');if(s==='dark'||(!s&&matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.classList.add('dark');})();</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is sales tax and how does it work?","acceptedAnswer":{"@type":"Answer","text":"Sales tax is a percentage levied on the sale of goods and services. In the US, it is imposed at both state and local levels. The combined rate (state + local) is what you typically pay at checkout."}},
+{"@type":"Question","name":"Do I need to collect sales tax if I sell online?","acceptedAnswer":{"@type":"Answer","text":"Yes, if you meet economic nexus thresholds in a state (usually $100,000 in sales or 200 transactions), you must register and collect sales tax there—even without a physical presence."}},
+{"@type":"Question","name":"Are groceries subject to sales tax?","acceptedAnswer":{"@type":"Answer","text":"Many states offer reduced rates or exemptions on grocery food. For example, Alabama taxes groceries at only 2% vs. 7% for general merchandise. Some states like Oregon have no sales tax at all."}},
+{"@type":"Question","name":"How do I calculate sales tax for a multi-state sale?","acceptedAnswer":{"@type":"Answer","text":"Use the buyer's shipping address to determine the correct rate. Different states have different rules—some tax based on seller location, others on buyer location. Our calculator helps you find the right rate for any state."}},
+{"@type":"Question","name":"Do I need to collect sales tax in states where I have no physical presence?","acceptedAnswer":{"@type":"Answer","text":"Since the 2018 South Dakota v. Wayfair Supreme Court ruling, most states require remote sellers to collect sales tax if they exceed economic nexus thresholds, regardless of physical presence."}}
+]}
+</script>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 transition-colors">
+<nav class="bg-white dark:bg-gray-800 shadow-sm border-b border-gray-200 dark:border-gray-700">
+<div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+<a href="index.html" class="text-lg font-bold text-indigo-600 dark:text-indigo-400 flex items-center gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/></svg>TaxCalc</a>
+<div class="hidden md:flex items-center gap-5 text-sm font-medium text-gray-600 dark:text-gray-300">
+<a href="calculator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">Calculator</a>
+<a href="compare.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">Compare</a>
+<a href="categories/index.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">Categories</a>
+<a href="blog/index.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">Blog</a>
+<a href="about.html" class="hover:text-indigo-600 dark:hover:text-indigo-400">About</a>
+<button id="darkBtn" class="p-1.5 rounded hover:bg-gray-100 dark:hover:bg-gray-700" onclick="toggleDark()">&#127769;</button>
+</div>
+<button class="md:hidden p-2 rounded" onclick="document.getElementById('m').classList.toggle('hidden')">
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+</button>
+</div>
+</nav>
+<div id="m" class="hidden md:hidden bg-white dark:bg-gray-800 px-4 pb-4 space-y-2 text-sm">
+<a href="calculator.html" class="block py-2">Calculator</a>
+<a href="compare.html" class="block py-2">Compare</a>
+<a href="blog/index.html" class="block py-2">Blog</a>
+</div>
+
+<main class="max-w-4xl mx-auto px-4 py-10">
+<h1 class="text-3xl font-bold text-gray-900 dark:text-white mb-8">Frequently Asked Questions</h1>
+
+<div class="space-y-6">
+<div class="card bg-white dark:bg-gray-800 rounded-2xl shadow border border-gray-100 dark:border-gray-700 p-6">
+<h2 class="text-lg font-bold text-gray-900 dark:text-white mb-2">What is sales tax and how does it work?</h2>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">Sales tax is a percentage levied on the sale of goods and services. In the United States, it is imposed at both state and local levels. The combined rate you see at checkout includes the state base rate plus any local jurisdiction additions (county, city, transit authority).</p>
+</div>
+
+<div class="card bg-white dark:bg-gray-800 rounded-2xl shadow border border-gray-100 dark:border-gray-700 p-6">
+<h2 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Do I need to collect sales tax if I sell online?</h2>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">Yes, if you meet economic nexus thresholds in a state. Since the 2018 Wayfair ruling, 45+ states require remote sellers to collect sales tax if they exceed $100,000 in sales or 200 transactions within the state. Even without reaching these thresholds, having inventory stored in a state (like using FBA warehouses) can create physical nexus obligations.</p>
+</div>
+
+<div class="card bg-white dark:bg-gray-800 rounded-2xl shadow border border-gray-100 dark:border-gray-700 p-6">
+<h2 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Are groceries subject to sales tax?</h2>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">It depends on the state. Many states offer reduced rates or full exemptions on grocery food items. For example, Alabama taxes groceries at only 2% vs. 7% for general merchandise. Colorado offers a 25% discount on grocery taxation. However, some states like Louisiana tax groceries at the full rate.</p>
+</div>
+
+<div class="card bg-white dark:bg-gray-800 rounded-2xl shadow border border-gray-100 dark:border-gray-700 p-6">
+<h2 class="text-lg font-bold text-gray-900 dark:text-white mb-2">How do I calculate sales tax for a multi-state sale?</h2>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">Use the buyer's shipping address to determine the correct rate. Most states tax based on destination—meaning the rate depends on where the product is delivered, not where it ships from. Our calculator lets you select any state and category to get an instant estimate.</p>
+</div>
+
+<div class="card bg-white dark:bg-gray-800 rounded-2xl shadow border border-gray-100 dark:border-gray-700 p-6">
+<h2 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Do I need to collect sales tax in states where I have no physical presence?</h2>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">Yes, in most cases. The Wayfair decision changed everything. Now, economic nexus laws require remote sellers to collect sales tax even without physical presence, as long as they exceed the threshold ($100K sales or 200 transactions in most states). Some states like New York and Texas have even lower thresholds.</p>
+</div>
+
+<div class="card bg-white dark:bg-gray-800 rounded-2xl shadow border border-gray-100 dark:border-gray-700 p-6">
+<h2 class="text-lg font-bold text-gray-900 dark:text-white mb-2">What products are exempt from sales tax?</h2>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">Common exemptions include: prescription drugs (all states), groceries (most states at reduced rates), clothing (many states under certain price limits), and educational materials. However, exemptions vary widely by state. Some states tax digital products while others don't—always check the specific state rules.</p>
+</div>
+
+<div class="card bg-white dark:bg-gray-800 rounded-2xl shadow border border-gray-100 dark:border-gray-700 p-6">
+<h2 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Is this calculator accurate for my state?</h2>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">Our calculator uses the latest state base rates and average local addition rates for all 50 states and DC. However, local rates can vary significantly within a state—especially in places like Alaska (up to 17.5%!) or Texas (up to 12%). For precise local rates, always check the official state tax website.</p>
+</div>
+</div>
+</main>
+
+<footer class="mt-16 border-t border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800">
+<div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-gray-400 dark:text-gray-500">&copy; 2026 TaxCalc. All rights reserved.</div>
+</footer>
+
+<script>function toggleDark(){const h=document.documentElement;if(h.classList.contains('dark')){h.classList.remove('dark');localStorage.setItem('theme','light');}else{h.classList.add('dark');localStorage.setItem('theme','dark');}}document.addEventListener('DOMContentLoaded',function(){const b=document.getElementById('darkBtn');if(b)b.innerHTML=document.documentElement.classList.contains('dark')?'&#9728;':'&#127769;';});</script>
+</body>
+</html>
