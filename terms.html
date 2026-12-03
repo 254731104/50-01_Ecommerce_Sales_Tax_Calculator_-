@@ -4,13 +4,27 @@
 <meta name="description" content="TaxCalc terms of service. Use our free sales tax calculator at your own risk. We provide information for reference only.">
 <link rel="canonical" href="https://salestaxcalc.pages.dev/terms.html">
 <script src="https://cdn.tailwindcss.com"></script><script>tailwind.config={darkMode:'class',theme:{extend:{colors:{primary:'#2563eb'}}}}</script>
-</head><body class="bg-gray-50 dark:bg-gray-900 dark:text-white transition-colors">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://salestaxcalc.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "Terms of Service - TaxCalc", "item": "https://salestaxcalc.pages.dev/terms.html"}]}</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Terms of Service - TaxCalc">
+<meta property="og:description" content="TaxCalc terms of service. Use our free sales tax calculator at your own risk. We provide information for reference only.">
+<meta property="og:url" content="https://salestaxcalc.pages.dev/terms.html">
+<meta property="og:image" content="https://salestaxcalc.pages.dev/images/og_cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Terms of Service - TaxCalc">
+<meta name="twitter:description" content="TaxCalc terms of service. Use our free sales tax calculator at your own risk. We provide information for reference only.">
+<meta name="twitter:image" content="https://salestaxcalc.pages.dev/images/og_cover.png">
+</head><body class="bg-white dark:bg-gray-900 dark:text-white">
 <nav class="bg-white dark:bg-gray-800 shadow-sm border-b dark:border-gray-700"><div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
 <a href="index.html" class="text-xl font-bold text-primary">TaxCalc</a><div class="flex gap-4 items-center">
 <a href="index.html" class="hover:text-primary">Home</a><a href="about.html" class="hover:text-primary">About</a><a href="contact.html" class="hover:text-primary">Contact</a>
-<button onclick="document.documentElement.classList.toggle('dark');localStorage.setItem('dk',document.documentElement.classList.contains('dark')?'1':'0')" class="p-2 rounded dark:bg-gray-700">&#9789;</button>
-</div></div></nav>
+&#9789;
+</div> <button id="darkModeToggle" onclick="document.body.classList.toggle('dark');localStorage.setItem('dm',document.body.classList.contains('dark')?'y':'n');" class="p-2 rounded bg-gray-100 dark:bg-gray-700" title="Toggle dark mode">&#9789;</button>
+<script>
+;
+</script></div></nav>
 <main class="max-w-4xl mx-auto px-4 py-12">
+    
 <h1 class="text-4xl font-bold mb-8">Terms of Service</h1>
 <p class="text-gray-500 mb-8">Last updated: January 2026</p>
 <div class="space-y-6">
@@ -32,4 +46,38 @@
 </div>
 </main>
 <footer class="border-t dark:border-gray-700 py-8 mt-12 text-center text-sm text-gray-400">&copy; 2026 TaxCalc</footer>
+
+<script>
+function toggleDark(){
+  var d=document.documentElement.classList.toggle('dark');
+  localStorage.setItem('darkMode', d?'1':'0');
+  var b=document.getElementById('darkBtn');
+  if(b) b.innerHTML = d ? '\u2600' : '\u263E';
+}
+(function(){
+  if(localStorage.getItem('darkMode')==='1'){document.documentElement.classList.add('dark');}
+  var b=document.getElementById('darkBtn'); if(b) b.innerHTML = document.documentElement.classList.contains('dark') ? '\u2600' : '\u263E';
+})();
+</script>
+
+<div id="share-block" class="max-w-3xl mx-auto px-4 my-12">
+  <div class="flex flex-wrap items-center gap-3 border-t border-slate-200 dark:border-slate-700 pt-6">
+    <span class="text-sm font-semibold text-slate-600 dark:text-slate-300 mr-1">Share:</span>
+    <a id="sb-tw" href="#" class="inline-flex items-center gap-1.5 bg-slate-900 hover:bg-slate-700 text-white text-sm px-3.5 py-2 rounded-lg transition">Twitter</a>
+    <a id="sb-fb" href="#" class="inline-flex items-center gap-1.5 bg-blue-600 hover:bg-blue-700 text-white text-sm px-3.5 py-2 rounded-lg transition">Facebook</a>
+    <a id="sb-dc" href="#" class="inline-flex items-center gap-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-sm px-3.5 py-2 rounded-lg transition">Discord</a>
+    <button id="sb-cp" class="inline-flex items-center gap-1.5 bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 dark:hover:bg-slate-600 text-slate-700 dark:text-slate-200 text-sm px-3.5 py-2 rounded-lg transition">Copy Link</button>
+  </div>
+</div>
+<script>
+(function(){
+  var u=encodeURIComponent(location.href), t=encodeURIComponent(document.title);
+  var tw=document.getElementById('sb-tw'), fb=document.getElementById('sb-fb'), dc=document.getElementById('sb-dc'), cp=document.getElementById('sb-cp');
+  if(tw) tw.href='https://twitter.com/intent/tweet?url='+u+'&text='+t;
+  if(fb) fb.href='https://www.facebook.com/sharer/sharer.php?u='+u;
+  if(dc) dc.href='https://discord.com/channels/@me?text='+t+'%20'+u;
+  if(cp) cp.onclick=function(){navigator.clipboard.writeText(location.href).then(function(){var o=cp.textContent;cp.textContent='Copied!';setTimeout(function(){cp.textContent=o;},1500);});};
+})();
+</script>
+<script src="js/common.js"></script>
 </body></html>

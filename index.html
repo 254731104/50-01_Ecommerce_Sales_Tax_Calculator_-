@@ -1,259 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Free Ecommerce Sales Tax Calculator - All 50 States | TaxCalc</title>
-  <meta name="description" content="Free sales tax calculator for ecommerce sellers. Calculate tax for all 50 US states instantly. Compare prices with tax, find tax-exempt products. No sign-up required.">
-  <meta name="keywords" content="ecommerce sales tax calculator, shopify tax calculator, sales tax by state, us sales tax rates 2026">
-  <meta name="author" content="TaxCalc Team">
-  <meta name="theme-color" content="#2563eb">
-  <link rel="canonical" href="https://salestaxcalc.pages.dev/">
-  <meta property="og:title" content="Free Ecommerce Sales Tax Calculator">
-  <meta property="og:description" content="Calculate sales tax for all 50 US states instantly. Free for Shopify, Amazon, Etsy sellers.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://salestaxcalc.pages.dev/">
-  <meta property="og:site_name" content="TaxCalc">
-  <meta property="og:locale" content="en_US">
-  <meta name="geo.region" content="US">
-  <link rel="alternate" hreflang="en" href="https://salestaxcalc.pages.dev/">
-  <meta name="google-site-verification" content="google5aa71d56b18699db.html">
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication","name":"Ecommerce Sales Tax Calculator","description":"Free sales tax calculator for all 50 US states","url":"https://salestaxcalc.pages.dev/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"TaxCalc"}}
-  </script>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4777085562103932" crossorigin="anonymous"></script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QMYH6CFRKN"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QMYH6CFRKN');</script>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>tailwind.config={darkMode:'class',theme:{extend:{colors:{primary:'#2563eb',secondary:'#7c3aed'}}}}</script>
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <style>
-    @media(prefers-color-scheme:dark){.dk{display:block}.lt{display:none}}
-    @media(prefers-color-scheme:light){.dk{display:none}.lt{display:block}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Ecommerce Sales Tax Calculator – All 50 States | TaxCalc</title>
+<meta name="description" content="Free ecommerce sales tax calculator for Shopify, Amazon and Etsy sellers. Calculate sales tax in all 50 states by product category. No signup.">
+<link rel="canonical" href="https://salestaxcalc.pages.dev/index.html">
+<meta property="og:title" content="Free Ecommerce Sales Tax Calculator – All 50 States | TaxCalc">
+<meta property="og:description" content="Free ecommerce sales tax calculator for Shopify, Amazon and Etsy sellers. Calculate sales tax in all 50 states by product category. No signup.">
+<meta property="og:image" content="https://salestaxcalc.pages.dev/images/og_cover.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://salestaxcalc.pages.dev/index.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Ecommerce Sales Tax Calculator – All 50 States | TaxCalc">
+<meta name="twitter:description" content="Free ecommerce sales tax calculator for Shopify, Amazon and Etsy sellers. Calculate sales tax in all 50 states by product category. No signup.">
+<meta name="twitter:image" content="https://salestaxcalc.pages.dev/images/og_cover.png">
+<meta name="theme-color" content="#4A90D9">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4777085562103932" crossorigin="anonymous"></script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>tailwind.config={darkMode:'class',theme:{extend:{colors:{brand:'#4A90D9'}}}};</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://salestaxcalc.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "Free Ecommerce Sales Tax Calculator – All 50 States | TaxCalc", "item": "https://salestaxcalc.pages.dev/index.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is ecommerce sales tax calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the taxable price by the destination state rate plus any applicable local rate. Our calculator applies the average local rate by default; switch to state rate only when you need the base component."}}, {"@type": "Question", "name": "Which states have no sales tax?", "acceptedAnswer": {"@type": "Answer", "text": "Alaska, Delaware, Montana, New Hampshire and Oregon have no statewide sales tax. Alaska and some localities still charge local tax."}}, {"@type": "Question", "name": "Do Shopify, Amazon and Etsy sellers all collect tax?", "acceptedAnswer": {"@type": "Answer", "text": "Marketplace facilitators usually collect and remit tax on marketplace sales, but you remain responsible for direct-store sales once you have nexus in a state."}}, {"@type": "Question", "name": "Is this calculator tax advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. Results are estimates based on published state and average local rates. Confirm product taxability and sourcing rules with your state revenue agency or a tax professional."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "TaxCalc Ecommerce Sales Tax Calculator", "url": "https://salestaxcalc.pages.dev/", "applicationCategory": "FinanceApplication", "operatingSystem": "Web Browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "browserRequirements": "Requires JavaScript"}</script>
 </head>
-<body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors min-h-screen">
-<nav class="bg-white dark:bg-gray-800 shadow-sm border-b dark:border-gray-700">
-  <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-    <a href="index.html" class="text-xl font-bold text-primary flex items-center gap-2"><i data-lucide="calculator" class="w-6 h-6"></i> Sales Tax Calculator</a>
-    <div class="hidden md:flex items-center gap-6">
-      <a href="index.html" class="hover:text-primary">Home</a>
-      <a href="#states" class="hover:text-primary">50 States</a>
-      <a href="compare.html" class="hover:text-primary">Compare</a>
-      <a href="blog/index.html" class="hover:text-primary">Blog</a>
-      <a href="about.html" class="hover:text-primary">About</a>
-      <a href="contact.html" class="hover:text-primary">Contact</a>
-      <button id="darkBtn" class="p-2 rounded-lg bg-gray-100 dark:bg-gray-700">&#9789;</button>
-    </div>
-    <div class="flex md:hidden gap-3 text-sm items-center">
-      <a href="compare.html" class="hover:text-primary">Compare</a>
-      <a href="blog/index.html" class="hover:text-primary">Blog</a>
-      <a href="about.html" class="hover:text-primary">About</a>
-      <button id="darkBtnM" class="p-1 rounded dark:bg-gray-700">&#9789;</button>
-    </div>
+<body class="bg-white text-slate-900 dark:bg-slate-900 dark:text-slate-100 antialiased">
+<nav class="sticky top-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-slate-200 dark:border-slate-700">
+ <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
+  <a href="index.html" class="font-extrabold text-lg text-brand flex items-center gap-2"><span aria-hidden="true">&#9670;</span> TaxCalc</a>
+  <div class="hidden lg:flex items-center gap-3 text-sm font-medium"><a href="index.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">Home</a><a href="calculator.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">Calculator</a><a href="states.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">States</a><a href="compare.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">Compare</a><a href="categories/index.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">Categories</a><a href="calendar.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">Tax Calendar</a><a href="blog/index.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">Blog</a><a href="about.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">About</a><a href="contact.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">Contact</a></div>
+  <div class="flex items-center gap-2">
+   <select aria-label="Jump to state" class="hidden md:block text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 px-2 py-1.5" onchange="if(this.value)location.href='states/'+this.value+'.html'">
+    <option value="">Jump to state</option><option value="AL">Alabama</option><option value="AK">Alaska</option><option value="AZ">Arizona</option><option value="AR">Arkansas</option><option value="CA">California</option><option value="CO">Colorado</option><option value="CT">Connecticut</option><option value="DE">Delaware</option><option value="DC">Washington DC</option><option value="FL">Florida</option><option value="GA">Georgia</option><option value="HI">Hawaii</option><option value="ID">Idaho</option><option value="IL">Illinois</option><option value="IN">Indiana</option><option value="IA">Iowa</option><option value="KS">Kansas</option><option value="KY">Kentucky</option><option value="LA">Louisiana</option><option value="ME">Maine</option><option value="MD">Maryland</option><option value="MA">Massachusetts</option><option value="MI">Michigan</option><option value="MN">Minnesota</option><option value="MS">Mississippi</option><option value="MO">Missouri</option><option value="MT">Montana</option><option value="NE">Nebraska</option><option value="NV">Nevada</option><option value="NH">New Hampshire</option><option value="NJ">New Jersey</option><option value="NM">New Mexico</option><option value="NY">New York</option><option value="NC">North Carolina</option><option value="ND">North Dakota</option><option value="OH">Ohio</option><option value="OK">Oklahoma</option><option value="OR">Oregon</option><option value="PA">Pennsylvania</option><option value="RI">Rhode Island</option><option value="SC">South Carolina</option><option value="SD">South Dakota</option><option value="TN">Tennessee</option><option value="TX">Texas</option><option value="UT">Utah</option><option value="VT">Vermont</option><option value="VA">Virginia</option><option value="WA">Washington</option><option value="WV">West Virginia</option><option value="WI">Wisconsin</option><option value="WY">Wyoming</option>
+   </select>
+   <button id="darkBtn" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-sm" aria-label="Toggle dark mode">&#9790;</button>
   </div>
+ </div>
+ <div class="lg:hidden overflow-x-auto px-4 pb-2 flex gap-4 text-xs text-slate-600 dark:text-slate-300"><a href="index.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">Home</a><a href="calculator.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">Calculator</a><a href="states.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">States</a><a href="compare.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">Compare</a><a href="categories/index.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">Categories</a><a href="calendar.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">Tax Calendar</a><a href="blog/index.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">Blog</a><a href="about.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">About</a><a href="contact.html" class="text-slate-600 dark:text-slate-300 hover:text-brand px-1">Contact</a></div>
 </nav>
-
-<section class="bg-gradient-to-r from-blue-600 to-purple-600 text-white py-16">
-  <div class="max-w-4xl mx-auto px-4 text-center">
-    <h1 class="text-4xl md:text-5xl font-bold mb-4">Free Ecommerce Sales Tax Calculator</h1>
-    <p class="text-xl opacity-90 mb-6">Calculate sales tax for all 50 US states instantly. Compare prices, find tax-exempt products. No sign-up required.</p>
-    <div class="flex flex-wrap justify-center gap-3">
-      <button onclick="sharePage('twitter')" class="bg-white/20 hover:bg-white/30 px-4 py-2 rounded-lg text-sm"><i data-lucide="twitter" class="w-4 h-4 inline mr-1"></i>Share on X</button>
-      <button onclick="sharePage('facebook')" class="bg-white/20 hover:bg-white/30 px-4 py-2 rounded-lg text-sm"><i data-lucide="facebook" class="w-4 h-4 inline mr-1"></i>Share</button>
-      <button onclick="sharePage('discord')" class="bg-white/20 hover:bg-white/30 px-4 py-2 rounded-lg text-sm"><i data-lucide="message-circle" class="w-4 h-4 inline mr-1"></i>Discord</button>
-      <button onclick="sharePage('copy')" class="bg-white/20 hover:bg-white/30 px-4 py-2 rounded-lg text-sm"><i data-lucide="copy" class="w-4 h-4 inline mr-1"></i>Copy Link</button>
-    </div>
-  </div>
+<main class="max-w-7xl mx-auto px-4 py-10">
+<header class="rounded-2xl bg-gradient-to-br from-brand to-sky-800 text-white p-8 md:p-12 mb-10">
+ <h1 class="text-3xl md:text-5xl font-extrabold leading-tight mb-4">Free Ecommerce Sales Tax Calculator – All 50 States</h1>
+ <p class="text-lg opacity-95 max-w-3xl">Instant sales tax for Shopify, Amazon and Etsy sellers. Pick a state, choose a product category and see the tax, total and effective rate in real time.</p>
+</header><section class="grid lg:grid-cols-5 gap-8 mb-12">
+ <div class="lg:col-span-3 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow p-6 md:p-8">
+  <h2 class="text-xl font-bold mb-5">Calculate Sales Tax for Any Product</h2>
+  <form data-calc data-state="" data-cat="general" class="grid md:grid-cols-2 gap-4" novalidate>
+ <div><label class="block text-sm font-semibold mb-1.5" for="calc-state-main">Shipping state</label>
+  <select id="calc-state-main" data-field="state" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 px-3 py-2.5" required></select></div>
+ <div><label class="block text-sm font-semibold mb-1.5" for="calc-cat-main">Product category</label>
+  <select id="calc-cat-main" data-field="cat" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 px-3 py-2.5"></select></div>
+ <div><label class="block text-sm font-semibold mb-1.5" for="calc-price-main">Price ($)</label>
+  <input id="calc-price-main" data-field="price" type="number" min="0" step="0.01" inputmode="decimal" value="99.99" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 px-3 py-2.5" placeholder="99.99" required></div>
+ <div><label class="block text-sm font-semibold mb-1.5" for="calc-dir-main">Calculation</label>
+  <select id="calc-dir-main" data-field="direction" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 px-3 py-2.5">
+   <option value="add">Add tax to price</option><option value="extract">Extract tax from total</option></select></div>
+ <div><label class="block text-sm font-semibold mb-1.5" for="calc-mode-main">Rate basis</label>
+  <select id="calc-mode-main" data-field="rate-mode" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 px-3 py-2.5">
+   <option value="combined">State + average local (estimate)</option><option value="state">State rate only</option></select></div>
+ <div class="flex items-end"><button type="submit" class="w-full rounded-lg bg-brand hover:bg-sky-700 text-white font-bold py-3 transition">Calculate Sales Tax</button></div>
+</form>
+<div data-calc-result hidden class="mt-6"></div>
+  <p class="text-xs text-slate-500 mt-4">Rates last reviewed January 2026. Local averages are approximations; verify at checkout.</p>
+ </div>
+ <aside class="lg:col-span-2 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 p-6">
+  <h2 class="text-xl font-bold mb-4">Sales Tax by State 2026</h2>
+  <div class="overflow-x-auto"><table class="w-full text-sm"><thead><tr class="text-left text-slate-500"><th class="py-2">State</th><th class="py-2 text-right">Base</th><th class="py-2 text-right">Combined*</th></tr></thead><tbody>
+  <tr class="border-t border-slate-200 dark:border-slate-700"><td class="py-2"><a class="text-brand hover:underline" href="states/alabama.html">Alabama</a></td><td class="py-2 text-right">4.00%</td><td class="py-2 text-right font-semibold">6.50%</td></tr><tr class="border-t border-slate-200 dark:border-slate-700"><td class="py-2"><a class="text-brand hover:underline" href="states/ak.html">Alaska</a></td><td class="py-2 text-right">0.00%</td><td class="py-2 text-right font-semibold">0.00%</td></tr><tr class="border-t border-slate-200 dark:border-slate-700"><td class="py-2"><a class="text-brand hover:underline" href="states/az.html">Arizona</a></td><td class="py-2 text-right">5.60%</td><td class="py-2 text-right font-semibold">6.10%</td></tr><tr class="border-t border-slate-200 dark:border-slate-700"><td class="py-2"><a class="text-brand hover:underline" href="states/ar.html">Arkansas</a></td><td class="py-2 text-right">6.00%</td><td class="py-2 text-right font-semibold">6.75%</td></tr><tr class="border-t border-slate-200 dark:border-slate-700"><td class="py-2"><a class="text-brand hover:underline" href="states/ca.html">California</a></td><td class="py-2 text-right">7.25%</td><td class="py-2 text-right font-semibold">9.25%</td></tr><tr class="border-t border-slate-200 dark:border-slate-700"><td class="py-2"><a class="text-brand hover:underline" href="states/co.html">Colorado</a></td><td class="py-2 text-right">2.90%</td><td class="py-2 text-right font-semibold">5.90%</td></tr><tr class="border-t border-slate-200 dark:border-slate-700"><td class="py-2"><a class="text-brand hover:underline" href="states/ct.html">Connecticut</a></td><td class="py-2 text-right">6.35%</td><td class="py-2 text-right font-semibold">7.10%</td></tr><tr class="border-t border-slate-200 dark:border-slate-700"><td class="py-2"><a class="text-brand hover:underline" href="states/de.html">Delaware</a></td><td class="py-2 text-right">0.00%</td><td class="py-2 text-right font-semibold">0.00%</td></tr><tr class="border-t border-slate-200 dark:border-slate-700"><td class="py-2"><a class="text-brand hover:underline" href="states/dc.html">Washington DC</a></td><td class="py-2 text-right">6.00%</td><td class="py-2 text-right font-semibold">7.25%</td></tr><tr class="border-t border-slate-200 dark:border-slate-700"><td class="py-2"><a class="text-brand hover:underline" href="states/fl.html">Florida</a></td><td class="py-2 text-right">6.00%</td><td class="py-2 text-right font-semibold">7.00%</td></tr><tr class="border-t border-slate-200 dark:border-slate-700"><td class="py-2"><a class="text-brand hover:underline" href="states/ga.html">Georgia</a></td><td class="py-2 text-right">4.00%</td><td class="py-2 text-right font-semibold">6.00%</td></tr><tr class="border-t border-slate-200 dark:border-slate-700"><td class="py-2"><a class="text-brand hover:underline" href="states/hi.html">Hawaii</a></td><td class="py-2 text-right">4.00%</td><td class="py-2 text-right font-semibold">4.50%</td></tr>
+  </tbody></table></div>
+  <a href="states.html" class="inline-block mt-4 text-sm font-semibold text-brand hover:underline">See all 51 jurisdictions →</a>
+  <p class="text-xs text-slate-500 mt-3">*State rate plus average local rate; illustrative only.</p>
+ </aside>
 </section>
-
-<section class="max-w-3xl mx-auto px-4 -mt-8">
-  <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 md:p-8">
-    <h2 class="text-2xl font-bold mb-6 flex items-center gap-2"><i data-lucide="dollar-sign" class="w-6 h-6 text-primary"></i> Calculate Sales Tax</h2>
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
-      <div><label class="block text-sm font-medium mb-1">Product Price ($)</label><input type="number" id="c-price" step="0.01" placeholder="99.99" class="w-full border dark:border-gray-600 rounded-lg px-4 py-2 dark:bg-gray-700"></div>
-      <div><label class="block text-sm font-medium mb-1">State</label><select id="c-state" class="w-full border dark:border-gray-600 rounded-lg px-4 py-2 dark:bg-gray-700">
-        <option value="">Select a state...</option>
-        <option value="AL">Alabama (4.00%)</option><option value="AK">Alaska (0.00%)</option>
-        <option value="AZ">Arizona (5.60%)</option><option value="AR">Arkansas (6.00%)</option>
-        <option value="CA">California (7.25%)</option><option value="CO">Colorado (2.90%)</option>
-        <option value="CT">Connecticut (6.35%)</option><option value="DE">Delaware (0.00%)</option>
-        <option value="DC">District of Columbia (6.00%)</option><option value="FL">Florida (6.00%)</option>
-        <option value="GA">Georgia (4.00%)</option><option value="HI">Hawaii (4.00%)</option>
-        <option value="ID">Idaho (6.00%)</option><option value="IL">Illinois (6.25%)</option>
-        <option value="IN">Indiana (7.00%)</option><option value="IA">Iowa (6.00%)</option>
-        <option value="KS">Kansas (6.20%)</option><option value="KY">Kentucky (6.00%)</option>
-        <option value="LA">Louisiana (4.00%)</option><option value="ME">Maine (5.00%)</option>
-        <option value="MD">Maryland (6.00%)</option><option value="MA">Massachusetts (6.25%)</option>
-        <option value="MI">Michigan (6.00%)</option><option value="MN">Minnesota (6.85%)</option>
-        <option value="MS">Mississippi (7.00%)</option><option value="MO">Missouri (4.25%)</option>
-        <option value="MT">Montana (0.00%)</option><option value="NE">Nebraska (5.50%)</option>
-        <option value="NV">Nevada (6.80%)</option><option value="NH">New Hampshire (0.00%)</option>
-        <option value="NJ">New Jersey (6.63%)</option><option value="NM">New Mexico (5.13%)</option>
-        <option value="NY">New York (4.00%)</option><option value="NC">North Carolina (4.75%)</option>
-        <option value="ND">North Dakota (5.00%)</option><option value="OH">Ohio (5.70%)</option>
-        <option value="OK">Oklahoma (4.50%)</option><option value="OR">Oregon (0.00%)</option>
-        <option value="PA">Pennsylvania (6.00%)</option><option value="RI">Rhode Island (7.00%)</option>
-        <option value="SC">South Carolina (6.00%)</option><option value="SD">South Dakota (4.50%)</option>
-        <option value="TN">Tennessee (7.00%)</option><option value="TX">Texas (6.25%)</option>
-        <option value="UT">Utah (6.11%)</option><option value="VT">Vermont (6.00%)</option>
-        <option value="VA">Virginia (5.30%)</option><option value="WA">Washington (6.50%)</option>
-        <option value="WV">West Virginia (6.00%)</option><option value="WI">Wisconsin (5.00%)</option>
-        <option value="WY">Wyoming (4.00%)</option>
-      </select></div>
-      <div><label class="block text-sm font-medium mb-1">Category</label><select id="c-cat" class="w-full border dark:border-gray-600 rounded-lg px-4 py-2 dark:bg-gray-700"><option value="general">General</option><option value="clothing">Clothing</option><option value="groceries">Groceries</option><option value="prescription">Prescription</option><option value="electronics">Electronics</option><option value="books">Books</option></select></div>
-    </div>
-    <button onclick="doCalc()" class="w-full bg-primary hover:bg-blue-700 text-white font-semibold py-3 rounded-lg transition-colors">Calculate Sales Tax</button>
-    <div id="c-result" class="mt-6 hidden">
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-        <div class="p-3 bg-blue-50 dark:bg-blue-900/30 rounded-lg text-center"><div class="text-sm text-gray-500">Rate</div><div id="r-rate" class="text-2xl font-bold text-primary">0%</div></div>
-        <div class="p-3 bg-green-50 dark:bg-green-900/30 rounded-lg text-center"><div class="text-sm text-gray-500">Tax</div><div id="r-tax" class="text-2xl font-bold text-green-600">$0.00</div></div>
-        <div class="p-3 bg-purple-50 dark:bg-purple-900/30 rounded-lg text-center"><div class="text-sm text-gray-500">Total</div><div id="r-total" class="text-2xl font-bold text-purple-600">$0.00</div></div>
-        <div class="p-3 bg-orange-50 dark:bg-orange-900/30 rounded-lg text-center"><div class="text-sm text-gray-500">State</div><div id="r-state" class="text-lg font-semibold">-</div></div>
-      </div>
-    </div>
-  </div>
+<section class="grid md:grid-cols-3 gap-6 mb-12">
+ <div class="rounded-xl border border-slate-200 dark:border-slate-700 p-6"><h3 class="font-bold mb-2">Shopify, Amazon, Etsy Tax Rates</h3><p class="text-sm text-slate-600 dark:text-slate-300">One tool for every sales channel. Separate marketplace sales from direct sales when you file.</p></div>
+ <div class="rounded-xl border border-slate-200 dark:border-slate-700 p-6"><h3 class="font-bold mb-2">50 States Compared</h3><p class="text-sm text-slate-600 dark:text-slate-300">Enter a price once and rank every jurisdiction by total cost. Export the result as CSV.</p><a href="compare.html" class="text-sm text-brand font-semibold hover:underline">Compare all states →</a></div>
+ <div class="rounded-xl border border-slate-200 dark:border-slate-700 p-6"><h3 class="font-bold mb-2">Tax Exempt Products List</h3><p class="text-sm text-slate-600 dark:text-slate-300">Food, clothing, books and prescription medicine rules vary. Our category guide makes it visible.</p><a href="categories/index.html" class="text-sm text-brand font-semibold hover:underline">View category guide →</a></div>
 </section>
-
-<section id="states" class="max-w-7xl mx-auto px-4 py-12">
-  <h2 class="text-3xl font-bold text-center mb-4">All 50 US States Sales Tax Rates (2026)</h2>
-  <p class="text-center text-gray-500 mb-8">Click any state for detailed info. Last updated: Jan 2026</p>
-  <a href="./states/index.html" class="block text-center text-primary hover:underline mb-6">View Complete 51-State Table &rarr;</a>
-  <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
-    <a href="./states/al.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">AL</div><div class="text-primary text-xl font-bold">4.00%</div><div class="text-xs text-gray-400 truncate">Alabama</div></a>
-    <a href="./states/ak.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">AK</div><div class="text-primary text-xl font-bold">0.00%</div><div class="text-xs text-gray-400 truncate">Alaska</div></a>
-    <a href="./states/az.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">AZ</div><div class="text-primary text-xl font-bold">5.60%</div><div class="text-xs text-gray-400 truncate">Arizona</div></a>
-    <a href="./states/ar.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">AR</div><div class="text-primary text-xl font-bold">6.00%</div><div class="text-xs text-gray-400 truncate">Arkansas</div></a>
-    <a href="./states/ca.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">CA</div><div class="text-primary text-xl font-bold">7.25%</div><div class="text-xs text-gray-400 truncate">California</div></a>
-    <a href="./states/co.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">CO</div><div class="text-primary text-xl font-bold">2.90%</div><div class="text-xs text-gray-400 truncate">Colorado</div></a>
-    <a href="./states/ct.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">CT</div><div class="text-primary text-xl font-bold">6.35%</div><div class="text-xs text-gray-400 truncate">Connecticut</div></a>
-    <a href="./states/de.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">DE</div><div class="text-primary text-xl font-bold">0.00%</div><div class="text-xs text-gray-400 truncate">Delaware</div></a>
-    <a href="./states/dc.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">DC</div><div class="text-primary text-xl font-bold">6.00%</div><div class="text-xs text-gray-400 truncate">Washington DC</div></a>
-    <a href="./states/fl.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">FL</div><div class="text-primary text-xl font-bold">6.00%</div><div class="text-xs text-gray-400 truncate">Florida</div></a>
-    <a href="./states/ga.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">GA</div><div class="text-primary text-xl font-bold">4.00%</div><div class="text-xs text-gray-400 truncate">Georgia</div></a>
-    <a href="./states/hi.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">HI</div><div class="text-primary text-xl font-bold">4.00%</div><div class="text-xs text-gray-400 truncate">Hawaii</div></a>
-    <a href="./states/id.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">ID</div><div class="text-primary text-xl font-bold">6.00%</div><div class="text-xs text-gray-400 truncate">Idaho</div></a>
-    <a href="./states/il.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">IL</div><div class="text-primary text-xl font-bold">6.25%</div><div class="text-xs text-gray-400 truncate">Illinois</div></a>
-    <a href="./states/in.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">IN</div><div class="text-primary text-xl font-bold">7.00%</div><div class="text-xs text-gray-400 truncate">Indiana</div></a>
-    <a href="./states/ia.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">IA</div><div class="text-primary text-xl font-bold">6.00%</div><div class="text-xs text-gray-400 truncate">Iowa</div></a>
-    <a href="./states/ks.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">KS</div><div class="text-primary text-xl font-bold">6.20%</div><div class="text-xs text-gray-400 truncate">Kansas</div></a>
-    <a href="./states/ky.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">KY</div><div class="text-primary text-xl font-bold">6.00%</div><div class="text-xs text-gray-400 truncate">Kentucky</div></a>
-    <a href="./states/la.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">LA</div><div class="text-primary text-xl font-bold">4.00%</div><div class="text-xs text-gray-400 truncate">Louisiana</div></a>
-    <a href="./states/me.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">ME</div><div class="text-primary text-xl font-bold">5.00%</div><div class="text-xs text-gray-400 truncate">Maine</div></a>
-    <a href="./states/md.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">MD</div><div class="text-primary text-xl font-bold">6.00%</div><div class="text-xs text-gray-400 truncate">Maryland</div></a>
-    <a href="./states/ma.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">MA</div><div class="text-primary text-xl font-bold">6.25%</div><div class="text-xs text-gray-400 truncate">Massachusetts</div></a>
-    <a href="./states/mi.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">MI</div><div class="text-primary text-xl font-bold">6.00%</div><div class="text-xs text-gray-400 truncate">Michigan</div></a>
-    <a href="./states/mn.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">MN</div><div class="text-primary text-xl font-bold">6.85%</div><div class="text-xs text-gray-400 truncate">Minnesota</div></a>
-    <a href="./states/ms.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">MS</div><div class="text-primary text-xl font-bold">7.00%</div><div class="text-xs text-gray-400 truncate">Mississippi</div></a>
-    <a href="./states/mo.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">MO</div><div class="text-primary text-xl font-bold">4.25%</div><div class="text-xs text-gray-400 truncate">Missouri</div></a>
-    <a href="./states/mt.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">MT</div><div class="text-primary text-xl font-bold">0.00%</div><div class="text-xs text-gray-400 truncate">Montana</div></a>
-    <a href="./states/ne.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">NE</div><div class="text-primary text-xl font-bold">5.50%</div><div class="text-xs text-gray-400 truncate">Nebraska</div></a>
-    <a href="./states/nv.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">NV</div><div class="text-primary text-xl font-bold">6.80%</div><div class="text-xs text-gray-400 truncate">Nevada</div></a>
-    <a href="./states/nh.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">NH</div><div class="text-primary text-xl font-bold">0.00%</div><div class="text-xs text-gray-400 truncate">New Hampshire</div></a>
-    <a href="./states/nj.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">NJ</div><div class="text-primary text-xl font-bold">6.63%</div><div class="text-xs text-gray-400 truncate">New Jersey</div></a>
-    <a href="./states/nm.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">NM</div><div class="text-primary text-xl font-bold">5.13%</div><div class="text-xs text-gray-400 truncate">New Mexico</div></a>
-    <a href="./states/ny.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">NY</div><div class="text-primary text-xl font-bold">4.00%</div><div class="text-xs text-gray-400 truncate">New York</div></a>
-    <a href="./states/nc.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">NC</div><div class="text-primary text-xl font-bold">4.75%</div><div class="text-xs text-gray-400 truncate">North Carolina</div></a>
-    <a href="./states/nd.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">ND</div><div class="text-primary text-xl font-bold">5.00%</div><div class="text-xs text-gray-400 truncate">North Dakota</div></a>
-    <a href="./states/oh.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">OH</div><div class="text-primary text-xl font-bold">5.70%</div><div class="text-xs text-gray-400 truncate">Ohio</div></a>
-    <a href="./states/ok.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">OK</div><div class="text-primary text-xl font-bold">4.50%</div><div class="text-xs text-gray-400 truncate">Oklahoma</div></a>
-    <a href="./states/or.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">OR</div><div class="text-primary text-xl font-bold">0.00%</div><div class="text-xs text-gray-400 truncate">Oregon</div></a>
-    <a href="./states/pa.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">PA</div><div class="text-primary text-xl font-bold">6.00%</div><div class="text-xs text-gray-400 truncate">Pennsylvania</div></a>
-    <a href="./states/ri.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">RI</div><div class="text-primary text-xl font-bold">7.00%</div><div class="text-xs text-gray-400 truncate">Rhode Island</div></a>
-    <a href="./states/sc.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">SC</div><div class="text-primary text-xl font-bold">6.00%</div><div class="text-xs text-gray-400 truncate">South Carolina</div></a>
-    <a href="./states/sd.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">SD</div><div class="text-primary text-xl font-bold">4.50%</div><div class="text-xs text-gray-400 truncate">South Dakota</div></a>
-    <a href="./states/tn.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">TN</div><div class="text-primary text-xl font-bold">7.00%</div><div class="text-xs text-gray-400 truncate">Tennessee</div></a>
-    <a href="./states/tx.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">TX</div><div class="text-primary text-xl font-bold">6.25%</div><div class="text-xs text-gray-400 truncate">Texas</div></a>
-    <a href="./states/ut.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">UT</div><div class="text-primary text-xl font-bold">6.11%</div><div class="text-xs text-gray-400 truncate">Utah</div></a>
-    <a href="./states/vt.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">VT</div><div class="text-primary text-xl font-bold">6.00%</div><div class="text-xs text-gray-400 truncate">Vermont</div></a>
-    <a href="./states/va.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">VA</div><div class="text-primary text-xl font-bold">5.30%</div><div class="text-xs text-gray-400 truncate">Virginia</div></a>
-    <a href="./states/wa.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">WA</div><div class="text-primary text-xl font-bold">6.50%</div><div class="text-xs text-gray-400 truncate">Washington</div></a>
-    <a href="./states/wv.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">WV</div><div class="text-primary text-xl font-bold">6.00%</div><div class="text-xs text-gray-400 truncate">West Virginia</div></a>
-    <a href="./states/wi.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">WI</div><div class="text-primary text-xl font-bold">5.00%</div><div class="text-xs text-gray-400 truncate">Wisconsin</div></a>
-    <a href="./states/wy.html" class="p-3 bg-white dark:bg-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center"><div class="font-bold text-lg">WY</div><div class="text-primary text-xl font-bold">4.00%</div><div class="text-xs text-gray-400 truncate">Wyoming</div></a>
-  </div>
+<section class="mb-12"><h2 class="text-2xl font-bold mb-4">Frequently Asked Questions</h2>
+ <dl class="space-y-4"><div class="rounded-xl border border-slate-200 dark:border-slate-700 p-5"><dt class="font-semibold">How is ecommerce sales tax calculated?</dt><dd class="text-sm text-slate-600 dark:text-slate-300 mt-1">Multiply the taxable price by the destination state rate plus any applicable local rate. Our calculator applies the average local rate by default; switch to state rate only when you need the base component.</dd></div><div class="rounded-xl border border-slate-200 dark:border-slate-700 p-5"><dt class="font-semibold">Which states have no sales tax?</dt><dd class="text-sm text-slate-600 dark:text-slate-300 mt-1">Alaska, Delaware, Montana, New Hampshire and Oregon have no statewide sales tax. Alaska and some localities still charge local tax.</dd></div><div class="rounded-xl border border-slate-200 dark:border-slate-700 p-5"><dt class="font-semibold">Do Shopify, Amazon and Etsy sellers all collect tax?</dt><dd class="text-sm text-slate-600 dark:text-slate-300 mt-1">Marketplace facilitators usually collect and remit tax on marketplace sales, but you remain responsible for direct-store sales once you have nexus in a state.</dd></div><div class="rounded-xl border border-slate-200 dark:border-slate-700 p-5"><dt class="font-semibold">Is this calculator tax advice?</dt><dd class="text-sm text-slate-600 dark:text-slate-300 mt-1">No. Results are estimates based on published state and average local rates. Confirm product taxability and sourcing rules with your state revenue agency or a tax professional.</dd></div></dl>
 </section>
-
-<section class="bg-white dark:bg-gray-800 py-12">
-  <div class="max-w-5xl mx-auto px-4">
-    <h2 class="text-3xl font-bold text-center mb-8">Why Use Our Free Calculator?</h2>
-    <div class="grid md:grid-cols-3 gap-8">
-      <div class="text-center"><i data-lucide="zap" class="w-12 h-12 mx-auto text-primary mb-3"></i><h3 class="font-bold text-lg mb-2">Instant & Free</h3><p class="text-gray-500">No sign-up. No limits. Results in milliseconds.</p></div>
-      <div class="text-center"><i data-lucide="shopping-cart" class="w-12 h-12 mx-auto text-primary mb-3"></i><h3 class="font-bold text-lg mb-2">Ecommerce Focused</h3><p class="text-gray-500">Built for Shopify, Amazon, Etsy sellers. Category exemptions included.</p></div>
-      <div class="text-center"><i data-lucide="globe" class="w-12 h-12 mx-auto text-primary mb-3"></i><h3 class="font-bold text-lg mb-2">All 50 States</h3><p class="text-gray-500">Rates sourced from official state tax websites. Updated regularly.</p></div>
-    </div>
+<p class="text-xs text-slate-500">Sources: official state revenue agency websites linked on each state page. Data reviewed January 2026. This tool provides estimates and is not tax advice.</p>
+</main>
+<div id="share-block" class="max-w-3xl mx-auto px-4 my-10">
+ <div class="flex flex-wrap items-center gap-3 border-t border-slate-200 dark:border-slate-700 pt-6">
+  <span class="text-sm font-semibold text-slate-600 dark:text-slate-300">Share:</span>
+  <a id="sb-tw" href="#" class="text-sm px-3.5 py-2 rounded-lg bg-slate-900 text-white">Twitter</a>
+  <a id="sb-fb" href="#" class="text-sm px-3.5 py-2 rounded-lg bg-sky-700 text-white">Facebook</a>
+  <a id="sb-dc" href="#" class="text-sm px-3.5 py-2 rounded-lg bg-brand text-white">Discord</a>
+  <button id="sb-cp" class="text-sm px-3.5 py-2 rounded-lg bg-slate-100 dark:bg-slate-700">Copy Link</button>
+ </div>
+</div>
+<footer class="border-t border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 py-8 text-sm text-slate-500">
+ <div class="max-w-7xl mx-auto px-4 text-center">
+  <div class="flex flex-wrap justify-center gap-5 mb-3">
+   <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+   <a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+   <a href="affiliate-disclosure.html">Affiliate Disclosure</a>
   </div>
-</section>
-
-<section class="max-w-5xl mx-auto px-4 py-12">
-  <h2 class="text-3xl font-bold text-center mb-8">How to Calculate Sales Tax</h2>
-  <div class="space-y-6">
-    <div class="flex gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-bold">1</div><div><h3 class="font-bold text-lg">Enter Price</h3><p class="text-gray-500">Type in your product price before tax.</p></div></div>
-    <div class="flex gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-bold">2</div><div><h3 class="font-bold text-lg">Select State</h3><p class="text-gray-500">Choose the state where the product is being sold.</p></div></div>
-    <div class="flex gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-bold">3</div><div><h3 class="font-bold text-lg">Choose Category</h3><p class="text-gray-500">Select product category to apply tax exemptions.</p></div></div>
-    <div class="flex gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-bold">4</div><div><h3 class="font-bold text-lg">Get Result</h3><p class="text-gray-500">See exact tax amount and total price instantly.</p></div></div>
-  </div>
-</section>
-
-<section class="bg-gray-100 dark:bg-gray-800 py-12">
-  <div class="max-w-4xl mx-auto px-4">
-    <h2 class="text-3xl font-bold text-center mb-8">Frequently Asked Questions</h2>
-    <div class="space-y-4">
-      <div class="bg-white dark:bg-gray-700 rounded-lg p-6"><h3 class="font-bold mb-2">What is the highest sales tax rate in the US?</h3><p class="text-gray-500">California has the highest base rate at 7.25%. Louisiana can reach up to 10.45% with local taxes.</p></div>
-      <div class="bg-white dark:bg-gray-700 rounded-lg p-6"><h3 class="font-bold mb-2">Which states have no sales tax?</h3><p class="text-gray-500">Delaware, Montana, New Hampshire, and Oregon have no state sales tax. Alaska has no state tax but some cities charge local taxes.</p></div>
-      <div class="bg-white dark:bg-gray-700 rounded-lg p-6"><h3 class="font-bold mb-2">Do I need to collect sales tax for my online store?</h3><p class="text-gray-500">If you have economic nexus in a state (typically $100K sales or 200 transactions), yes. Each state sets its own threshold.</p></div>
-      <div class="bg-white dark:bg-gray-700 rounded-lg p-6"><h3 class="font-bold mb-2">Are clothes tax-free?</h3><p class="text-gray-500">Many states offer clothing tax exemptions, especially during back-to-school periods. Massachusetts has no sales tax on clothing.</p></div>
-      <div class="bg-white dark:bg-gray-700 rounded-lg p-6"><h3 class="font-bold mb-2">How is sales tax calculated?</h3><p class="text-gray-500">Multiply the price by the rate. Example: $100 x 7.25% = $7.25 tax. Total = $107.25.</p></div>
-    </div>
-  </div>
-</section>
-
-<footer class="border-t dark:border-gray-700 py-8 mt-12">
-  <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-6 text-sm">
-    <div><h4 class="font-bold mb-2">TaxCalc</h4><p class="text-gray-500">Free sales tax calculator for all 50 US states. Built for ecommerce sellers.</p></div>
-    <div><h4 class="font-bold mb-2">Tools</h4><ul class="space-y-1 text-gray-500"><li><a href="./states/index.html" class="hover:text-primary">All 50 States</a></li><li><a href="compare.html" class="hover:text-primary">Compare States</a></li><li><a href="blog/index.html" class="hover:text-primary">Blog</a></li></ul></div>
-    <div><h4 class="font-bold mb-2">Legal</h4><ul class="space-y-1 text-gray-500"><li><a href="about.html" class="hover:text-primary">About</a></li><li><a href="privacy.html" class="hover:text-primary">Privacy</a></li><li><a href="terms.html" class="hover:text-primary">Terms</a></li><li><a href="contact.html" class="hover:text-primary">Contact</a></li><li><a href="faq.html" class="hover:text-primary">FAQ</a></li></ul></div>
-    <div><h4 class="font-bold mb-2">Disclaimer</h4><p class="text-gray-500">For reference only. Not tax advice. Consult a professional. Data from official state websites.</p></div>
-  </div>
-  <div class="max-w-7xl mx-auto px-4 mt-6 pt-4 border-t dark:border-gray-700 text-center text-sm text-gray-400">&copy; 2026 TaxCalc. All rights reserved.</div>
+  <p>&copy; <span data-year>2026</span> TaxCalc. Estimates only — not tax advice.</p>
+ </div>
 </footer>
-
-<script>
-(function(){
-  var dk=localStorage.getItem('dk');if(dk==='1')document.documentElement.classList.add('dark');
-  var btns=document.querySelectorAll('[id^="darkBtn"]');
-  btns.forEach(function(b){b.addEventListener('click',function(){document.documentElement.classList.toggle('dark');localStorage.setItem('dk',document.documentElement.classList.contains('dark')?'1':'0');});});
-})();
-function sharePage(p){var u=encodeURIComponent(location.href),t=encodeURIComponent('Free Sales Tax Calculator for 50 US States');
-  if(p==='twitter')window.open('https://twitter.com/intent/tweet?url='+u+'&text='+t);
-  else if(p==='facebook')window.open('https://www.facebook.com/sharer/sharer.php?u='+u);
-  else if(p==='discord')window.open('https://discord.com/api/embeds/create?url='+u+'&description='+t);
-  else if(p==='copy'){navigator.clipboard.writeText(location.href);alert('Link copied!');}}
-
-var stateRates={"AL":0.04,"AK":0.00,"AZ":0.056,"AR":0.06,"CA":0.0725,"CO":0.029,"CT":0.0635,"DE":0.00,"DC":0.06,"FL":0.06,"GA":0.04,"HI":0.04,"ID":0.06,"IL":0.0625,"IN":0.07,"IA":0.06,"KS":0.062,"KY":0.06,"LA":0.04,"ME":0.05,"MD":0.06,"MA":0.0625,"MI":0.06,"MN":0.0685,"MS":0.07,"MO":0.0425,"MT":0.00,"NE":0.055,"NV":0.068,"NH":0.00,"NJ":0.0663,"NM":0.05125,"NY":0.04,"NC":0.0475,"ND":0.05,"OH":0.057,"OK":0.045,"OR":0.00,"PA":0.06,"RI":0.07,"SC":0.06,"SD":0.045,"TN":0.07,"TX":0.0625,"UT":0.0611,"VT":0.06,"VA":0.053,"WA":0.065,"WV":0.06,"WI":0.05,"WY":0.04};
-var stateNames={"AL":"Alabama","AK":"Alaska","AZ":"Arizona","AR":"Arkansas","CA":"California","CO":"Colorado","CT":"Connecticut","DE":"Delaware","DC":"District of Columbia","FL":"Florida","GA":"Georgia","HI":"Hawaii","ID":"Idaho","IL":"Illinois","IN":"Indiana","IA":"Iowa","KS":"Kansas","KY":"Kentucky","LA":"Louisiana","ME":"Maine","MD":"Maryland","MA":"Massachusetts","MI":"Michigan","MN":"Minnesota","MS":"Mississippi","MO":"Missouri","MT":"Montana","NE":"Nebraska","NV":"Nevada","NH":"New Hampshire","NJ":"New Jersey","NM":"New Mexico","NY":"New York","NC":"North Carolina","ND":"North Dakota","OH":"Ohio","OK":"Oklahoma","OR":"Oregon","PA":"Pennsylvania","RI":"Rhode Island","SC":"South Carolina","SD":"South Dakota","TN":"Tennessee","TX":"Texas","UT":"Utah","VT":"Vermont","VA":"Virginia","WA":"Washington","WV":"West Virginia","WI":"Wisconsin","WY":"Wyoming"};
-var catExemptions={"AL":"groceries","AZ":"groceries(except prepared)", "AR":"groceries","CA":"none","CO":"clothing, groceries","CT":"groceries(except prepared)","DC":"clothing($100+)","FL":"groceries","GA":"groceries","IL":"groceries, prescription drugs","IN":"groceries","KS":"groceries(except prepared)","KY":"groceries","LA":"groceries","MA":"groceries","MD":"groceries","MI":"prepared food","MN":"prescription drugs","MS":"prescription drugs, groceries","MO":"prescription drugs, groceries","NJ":"prescription drugs, groceries","NM":"prescription drugs","NY":"groceries(except prepared)","NC":"groceries","OH":"prescription drugs, groceries","PA":"groceries(except prepared)","SC":"groceries","TN":"prescription drugs, groceries(except prepared)","UT":"prescription drugs","VT":"groceries","VA":"groceries","WA":"clothing, groceries","WV":"clothing($20+), groceries"};
-var exemptMap={"clothing":"clothing","groceries":"groceries","prescription":"prescription","prepared food":"prepared"};
-
-function doCalc(){
-  var price=parseFloat(document.getElementById('c-price').value);
-  var state=document.getElementById('c-state').value;
-  var cat=document.getElementById('c-cat').value;
-  if(isNaN(price)||!state){alert('Please enter a price and select a state.');return;}
-  var rate=stateRates[state]||0;
-  if(cat!=='general'&&cat!==''){
-    var ex=catExemptions[state]||"";
-    if(ex!=="none"&&ex.indexOf(cat)>-1)rate=0;
-  }
-  var tax=price*rate;
-  var total=price+tax;
-  document.getElementById('r-rate').textContent=(rate*100).toFixed(2)+'%';
-  document.getElementById('r-tax').textContent='$'+tax.toFixed(2);
-  document.getElementById('r-total').textContent='$'+total.toFixed(2);
-  document.getElementById('r-state').textContent=state+' - '+stateNames[state];
-  document.getElementById('c-result').classList.remove('hidden');
-}
-</script>
-<script>lucide.createIcons();</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the highest sales tax rate in the US?","acceptedAnswer":{"@type":"Answer","text":"California base rate 7.25%, Louisiana up to 10.45% with local taxes."}},{"@type":"Question","name":"Which states have no sales tax?","acceptedAnswer":{"@type":"Answer","text":"Delaware, Montana, New Hampshire, Oregon have no state sales tax."}},{"@type":"Question","name":"Do I need to collect sales tax online?","acceptedAnswer":{"@type":"Answer","text":"If you have economic nexus ($100K or 200 transactions) in a state, yes."}}]}</script>
-</body></html>
+<script src="js/tax-rates.js"></script>
+<script src="js/tools.js"></script>
+<script src="js/common.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="How to Report and Remit Sales Tax Across State Lines">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F6FB0"/><stop offset="1" stop-color="#123B63"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/>
+<circle cx="700" cy="120" r="150" fill="#ffffff" opacity="0.07"/><circle cx="90" cy="540" r="170" fill="#ffffff" opacity="0.05"/>
+<text x="56" y="88" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" letter-spacing="3" fill="#ffffff" opacity="0.85">TAXCALC · GUIDE 18</text>
+<g font-family="Arial,Helvetica,sans-serif"><text x="56" y="330" font-size="36" font-weight="700" fill="#ffffff">How to Report and Remit</text><text x="56" y="376" font-size="36" font-weight="700" fill="#ffffff">Sales Tax Across State</text><text x="56" y="422" font-size="36" font-weight="700" fill="#ffffff">Lines</text></g>
+<rect x="80" y="400" width="56" height="70" rx="8" fill="#ffffff" opacity="0.28"/><rect x="176" y="352" width="56" height="118" rx="8" fill="#ffffff" opacity="0.44000000000000006"/><rect x="272" y="378" width="56" height="92" rx="8" fill="#ffffff" opacity="0.6000000000000001"/><rect x="368" y="320" width="56" height="150" rx="8" fill="#ffffff" opacity="0.76"/><rect x="464" y="360" width="56" height="110" rx="8" fill="#ffffff" opacity="0.28"/><rect x="560" y="332" width="56" height="138" rx="8" fill="#ffffff" opacity="0.44000000000000006"/><rect x="656" y="386" width="56" height="84" rx="8" fill="#ffffff" opacity="0.6000000000000001"/>
+<text x="56" y="560" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#ffffff" opacity="0.8">salestaxcalc.pages.dev</text>
+</svg>

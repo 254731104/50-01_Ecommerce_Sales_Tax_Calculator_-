@@ -9,8 +9,18 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <script>tailwind.config={darkMode:'class',theme:{extend:{colors:{primary:'#2563eb'}}}}</script>
   <script src="https://unpkg.com/lucide@latest"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://salestaxcalc.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "About TaxCalc - Meet the Team Behind Free Sales Tax Calculator", "item": "https://salestaxcalc.pages.dev/about.html"}]}</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="About TaxCalc - Meet the Team Behind Free Sales Tax Calculator">
+<meta property="og:description" content="TaxCalc is built by ecommerce sellers for ecommerce sellers. Learn about our mission to make sales tax calculation free and accessible for everyone.">
+<meta property="og:url" content="https://salestaxcalc.pages.dev/about.html">
+<meta property="og:image" content="https://salestaxcalc.pages.dev/images/og_cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About TaxCalc - Meet the Team Behind Free Sales Tax Calculator">
+<meta name="twitter:description" content="TaxCalc is built by ecommerce sellers for ecommerce sellers. Learn about our mission to make sales tax calculation free and accessible for everyone.">
+<meta name="twitter:image" content="https://salestaxcalc.pages.dev/images/og_cover.png">
 </head>
-<body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors">
+<body class="bg-white dark:bg-gray-900 dark:text-white">
 <nav class="bg-white dark:bg-gray-800 shadow-sm border-b dark:border-gray-700">
   <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
     <a href="index.html" class="text-xl font-bold text-primary flex items-center gap-2"><i data-lucide="calculator" class="w-6 h-6"></i> Sales Tax Calculator</a>
@@ -18,11 +28,15 @@
       <a href="index.html" class="hover:text-primary">Home</a>
       <a href="about.html" class="hover:text-primary font-bold text-primary">About</a>
       <a href="contact.html" class="hover:text-primary">Contact</a>
-      <button onclick="document.documentElement.classList.toggle('dark');localStorage.setItem('dk',document.documentElement.classList.contains('dark')?'1':'0')" class="p-2 rounded bg-gray-100 dark:bg-gray-700">&#9789;</button>
+      &#9789;
     </div>
-  </div>
+   <button id="darkModeToggle" onclick="document.body.classList.toggle('dark');localStorage.setItem('dm',document.body.classList.contains('dark')?'y':'n');" class="p-2 rounded bg-gray-100 dark:bg-gray-700" title="Toggle dark mode">&#9789;</button>
+<script>
+;
+</script></div>
 </nav>
 <main class="max-w-4xl mx-auto px-4 py-12">
+    
   <h1 class="text-4xl font-bold mb-8">About TaxCalc</h1>
 
   <section class="mb-10">
@@ -45,29 +59,7 @@
     </ul>
   </section>
 
-  <section class="mb-10">
-    <h2 class="text-2xl font-bold mb-4">Our Team</h2>
-    <div class="grid md:grid-cols-3 gap-6">
-      <div class="bg-white dark:bg-gray-800 rounded-lg p-6 text-center shadow">
-        <div class="w-20 h-20 rounded-full bg-blue-100 dark:bg-blue-900 mx-auto mb-4 flex items-center justify-center"><i data-lucide="user" class="w-10 h-10 text-primary"></i></div>
-        <h3 class="font-bold text-lg">Sarah Chen</h3>
-        <p class="text-sm text-gray-500 mb-2">Founder & CEO</p>
-        <p class="text-sm text-gray-600 dark:text-gray-300">Former Amazon FBA seller with 8 years of ecommerce experience. Passionate about making tax compliance accessible.</p>
-      </div>
-      <div class="bg-white dark:bg-gray-800 rounded-lg p-6 text-center shadow">
-        <div class="w-20 h-20 rounded-full bg-green-100 dark:bg-green-900 mx-auto mb-4 flex items-center justify-center"><i data-lucide="code" class="w-10 h-10 text-green-600"></i></div>
-        <h3 class="font-bold text-lg">Mike Rodriguez</h3>
-        <p class="text-sm text-gray-500 mb-2">Lead Developer</p>
-        <p class="text-sm text-gray-600 dark:text-gray-300">Full-stack developer with expertise in tax data APIs and frontend engineering. Makes sure our calculators are fast and accurate.</p>
-      </div>
-      <div class="bg-white dark:bg-gray-800 rounded-lg p-6 text-center shadow">
-        <div class="w-20 h-20 rounded-full bg-purple-100 dark:bg-purple-900 mx-auto mb-4 flex items-center justify-center"><i data-lucide="book-open" class="w-10 h-10 text-purple-600"></i></div>
-        <h3 class="font-bold text-lg">Emily Watson</h3>
-        <p class="text-sm text-gray-500 mb-2">Content Strategist</p>
-        <p class="text-sm text-gray-600 dark:text-gray-300">Former tax journalist turned content writer. Writes our blog posts and educational materials to help sellers understand tax rules.</p>
-      </div>
-    </div>
-  </section>
+  <section class="mb-10"><h2 class="text-2xl font-bold mb-4">About This Project</h2><p class="text-gray-600 dark:text-gray-300">TaxCalc is a free, browser-based reference for ecommerce sellers. The calculators run entirely on your device — no account, no uploaded sales data. We publish the state and local rate sources on every jurisdiction page so you can verify each figure.</p></section>
 
   <section class="mb-10">
     <h2 class="text-2xl font-bold mb-4">Our Data Sources</h2>
@@ -117,5 +109,41 @@
   </div>
 </footer>
 <script>lucide.createIcons();</script>
+
+<script>
+function toggleDark(){
+  var d=document.documentElement.classList.toggle('dark');
+  localStorage.setItem('darkMode', d?'1':'0');
+  var b=document.getElementById('darkBtn');
+  if(b) b.innerHTML = d ? '\u2600' : '\u263E';
+}
+(function(){
+  if(localStorage.getItem('darkMode')==='1'){document.documentElement.classList.add('dark');}
+  var b=document.getElementById('darkBtn'); if(b) b.innerHTML = document.documentElement.classList.contains('dark') ? '\u2600' : '\u263E';
+})();
+</script>
+
+<p class="text-xs text-slate-500 mt-8">Data reviewed January 2026 from official state revenue agency sources. Estimates only — not tax advice.</p>
+
+<div id="share-block" class="max-w-3xl mx-auto px-4 my-12">
+  <div class="flex flex-wrap items-center gap-3 border-t border-slate-200 dark:border-slate-700 pt-6">
+    <span class="text-sm font-semibold text-slate-600 dark:text-slate-300 mr-1">Share:</span>
+    <a id="sb-tw" href="#" class="inline-flex items-center gap-1.5 bg-slate-900 hover:bg-slate-700 text-white text-sm px-3.5 py-2 rounded-lg transition">Twitter</a>
+    <a id="sb-fb" href="#" class="inline-flex items-center gap-1.5 bg-blue-600 hover:bg-blue-700 text-white text-sm px-3.5 py-2 rounded-lg transition">Facebook</a>
+    <a id="sb-dc" href="#" class="inline-flex items-center gap-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-sm px-3.5 py-2 rounded-lg transition">Discord</a>
+    <button id="sb-cp" class="inline-flex items-center gap-1.5 bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 dark:hover:bg-slate-600 text-slate-700 dark:text-slate-200 text-sm px-3.5 py-2 rounded-lg transition">Copy Link</button>
+  </div>
+</div>
+<script>
+(function(){
+  var u=encodeURIComponent(location.href), t=encodeURIComponent(document.title);
+  var tw=document.getElementById('sb-tw'), fb=document.getElementById('sb-fb'), dc=document.getElementById('sb-dc'), cp=document.getElementById('sb-cp');
+  if(tw) tw.href='https://twitter.com/intent/tweet?url='+u+'&text='+t;
+  if(fb) fb.href='https://www.facebook.com/sharer/sharer.php?u='+u;
+  if(dc) dc.href='https://discord.com/channels/@me?text='+t+'%20'+u;
+  if(cp) cp.onclick=function(){navigator.clipboard.writeText(location.href).then(function(){var o=cp.textContent;cp.textContent='Copied!';setTimeout(function(){cp.textContent=o;},1500);});};
+})();
+</script>
+<script src="js/common.js"></script>
 </body>
 </html>

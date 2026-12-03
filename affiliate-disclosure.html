@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Affiliate Disclosure</title>
+<meta name="description" content="Affiliate disclosure for this website.">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>:root{color-scheme:light dark}</style>
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        primary: '#2563eb',
+        secondary: '#7c3aed'
+      }
+    }
+  }
+}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://salestaxcalc.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "Affiliate Disclosure", "item": "https://salestaxcalc.pages.dev/affiliate-disclosure.html"}]}</script><link rel="canonical" href="https://salestaxcalc.pages.dev/affiliate-disclosure.html">
+<meta property="og:title" content="Affiliate Disclosure | TaxCalc">
+<meta property="og:description" content="How TaxCalc handles affiliate links and recommendations.">
+<meta property="og:url" content="https://salestaxcalc.pages.dev/affiliate-disclosure.html">
+<meta property="og:image" content="https://salestaxcalc.pages.dev/images/og_cover.png">
+</head>
+<body class="bg-white dark:bg-gray-900 dark:text-white">
+<header class="bg-gradient-to-r from-yellow-400 to-orange-500 text-white shadow-lg">
+<div class="max-w-4xl mx-auto px-4 py-4"><a href="index.html" class="text-xl font-bold">&larr; Back to Home</a></div>
+</header>
+<main class="max-w-4xl mx-auto px-4 py-12">
+    
+<h1 class="text-4xl font-bold mb-6">Affiliate Disclosure</h1>
+<div class="prose prose-lg max-w-none">
+<p>Last updated: July 2026</p>
+<h2>Affiliate Links</h2>
+<p>This website contains affiliate links. When you click on these links and make a purchase, we may receive a small commission at no additional cost to you.</p>
+<h2>No Endorsement</h2>
+<p>We only recommend products and services that we believe will add value to our readers. Our opinions are our own, and affiliate relationships do not influence our content.</p>
+<h2>Transparency</h2>
+<p>We believe in full transparency. This affiliate disclosure is provided in compliance with the Federal Trade Commission (FTC) guidelines and ensures that our audience understands our relationship with product and service providers.</p>
+</div>
+</main>
+
+<script>
+function toggleDark(){
+  var d=document.documentElement.classList.toggle('dark');
+  localStorage.setItem('darkMode', d?'1':'0');
+  var b=document.getElementById('darkBtn');
+  if(b) b.innerHTML = d ? '\u2600' : '\u263E';
+}
+(function(){
+  if(localStorage.getItem('darkMode')==='1'){document.documentElement.classList.add('dark');}
+  var b=document.getElementById('darkBtn'); if(b) b.innerHTML = document.documentElement.classList.contains('dark') ? '\u2600' : '\u263E';
+})();
+</script>
+
+<p class="text-xs text-slate-500 mt-8">Data reviewed January 2026 from official state revenue agency sources. Estimates only — not tax advice.</p>
+
+<div id="share-block" class="max-w-3xl mx-auto px-4 my-12">
+  <div class="flex flex-wrap items-center gap-3 border-t border-slate-200 dark:border-slate-700 pt-6">
+    <span class="text-sm font-semibold text-slate-600 dark:text-slate-300 mr-1">Share:</span>
+    <a id="sb-tw" href="#" class="inline-flex items-center gap-1.5 bg-slate-900 hover:bg-slate-700 text-white text-sm px-3.5 py-2 rounded-lg transition">Twitter</a>
+    <a id="sb-fb" href="#" class="inline-flex items-center gap-1.5 bg-blue-600 hover:bg-blue-700 text-white text-sm px-3.5 py-2 rounded-lg transition">Facebook</a>
+    <a id="sb-dc" href="#" class="inline-flex items-center gap-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-sm px-3.5 py-2 rounded-lg transition">Discord</a>
+    <button id="sb-cp" class="inline-flex items-center gap-1.5 bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 dark:hover:bg-slate-600 text-slate-700 dark:text-slate-200 text-sm px-3.5 py-2 rounded-lg transition">Copy Link</button>
+  </div>
+</div>
+<script>
+(function(){
+  var u=encodeURIComponent(location.href), t=encodeURIComponent(document.title);
+  var tw=document.getElementById('sb-tw'), fb=document.getElementById('sb-fb'), dc=document.getElementById('sb-dc'), cp=document.getElementById('sb-cp');
+  if(tw) tw.href='https://twitter.com/intent/tweet?url='+u+'&text='+t;
+  if(fb) fb.href='https://www.facebook.com/sharer/sharer.php?u='+u;
+  if(dc) dc.href='https://discord.com/channels/@me?text='+t+'%20'+u;
+  if(cp) cp.onclick=function(){navigator.clipboard.writeText(location.href).then(function(){var o=cp.textContent;cp.textContent='Copied!';setTimeout(function(){cp.textContent=o;},1500);});};
+})();
+</script>
+<script src="js/common.js"></script>
+</body>
+</html>
