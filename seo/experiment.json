@@ -1,0 +1,17 @@
+{
+  "site": "50_1_Ecommerce_Sales_Tax_Calculator",
+  "strategy": "seo-title-optimization",
+  "source": "https://mp.weixin.qq.com/s/q9brNUDwT0eoBlARdr7F7g",
+  "applied": "2026-12-04",
+  "rules": [
+    "title <=60 chars with primary keyword first and brand last",
+    "og/twitter titles aligned to rewritten title",
+    "H1 trimmed <=70 chars and keyword-first"
+  ],
+  "counts": {
+    "title": 90,
+    "h1": 3,
+    "og": 101,
+    "pages": 101
+  }
+}
